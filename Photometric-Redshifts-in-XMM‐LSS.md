@@ -13,9 +13,9 @@ The relative merits of the three methods are discussed and evaluated in Hatfield
 
 ## Coverage
 
-XMM-LSS: 1,674,689 objects within 2 degrees of pointing
+**XMM-LSS:** 1,674,689 objects within 2 degrees of pointing
 
-Published: August 2022
+**Published:** August 2022
 
 
 
