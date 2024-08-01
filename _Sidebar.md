@@ -1,6 +1,11 @@
-  * [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Home)
-  * [Catalogues](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogues)
-    * [Photometric Redshifts in XMM-LSS](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-XMM%E2%80%90LSS)
-    * [Photometric Redshifts in COSMOS](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-COSMOS)
-    * [The XMM-SERVS survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-field.-New-XMM%E2%80%90Newton-point%E2%80%90source-cat.)
-    * [Template](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template)
+* [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Home)
+<details>
+  <summary>Catalogues</summary>
+  <ul>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-XMM%E2%80%90LSS">Photometric Redshifts in XMM-LSS</a></li>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-COSMOS">Photometric Redshifts in COSMOS</a></li>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-field.-New-XMM%E2%80%90Newton-point%E2%80%90source-cat.">The XMM-SERVS survey</a></li>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
+  </ul>
+</details>
+
