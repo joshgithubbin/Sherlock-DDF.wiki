@@ -1,3 +1,5 @@
+**Reference paper:** https://ui.adsabs.harvard.edu/abs/2022MNRAS.513.3719H/abstract
+
 
 ## Summary
 
