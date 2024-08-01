@@ -15,6 +15,8 @@ The relative merits of the three methods are discussed and evaluated in Hatfield
 
 **XMM-LSS:** 1,674,689 objects within 2 degrees of pointing
 
+![](https://raw.githubusercontent.com/joshgithubbin/Sherlock-DDF/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS-Hatfield-XMM.png)
+
 **Published:** August 2022
 
 
