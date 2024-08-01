@@ -1,4 +1,5 @@
-**Summary**
+
+##Summary
 
 A catalogue of photometric redshift estimates for 2.7 million sources in the COSMOS and XMM-LSS extragalactic fields. Both optical and near-infrared photomet ry is used for the calculation of the estimates (u, g, r, i, z, y, Y, J, H, Ks). Three sets of photometric redshift estimates (alongside the photometry) are included in the catalogue: i) calculated using template fitting, ii) calculated using machine learning, and iii) a hybrid method that seeks to combine i) and ii).
 
@@ -10,9 +11,20 @@ Photometric redshifts are calculated in three ways: i) Using Template-fitting wi
 
 The relative merits of the three methods are discussed and evaluated in Hatfield et al. (2020MNRAS.498.5498H), but in general iii) is found to perform best and take the best aspects of approaches i) and ii).
 
-**Coverage**
+##Coverage
 
-**Redshifts**
+XMM-LSS: 1,674,689 objects within 2 degrees of pointing
+
+Published: August 2022
+
+
+
+##Redshifts
+**ZphHBbest:**
+
+**ZphMLbest:**
+
+**ZphTemp:** 
 
 ****
 
