@@ -1,1 +1,1 @@
-_**Author:** jweston04@qub.ac.uk_
+_**Author:** jweston04@qub.ac.uk , Queen's University Belfast_
