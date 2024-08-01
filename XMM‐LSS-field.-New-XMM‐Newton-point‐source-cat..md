@@ -17,7 +17,9 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 
 ## Redshifts
 
-**Z:** Brief summary of redshift metric
+**zph:** Brief summary of redshift metric
+
+**zsp:**
 
 
 ****
