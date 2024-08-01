@@ -23,11 +23,13 @@ The relative merits of the three methods are discussed and evaluated in Hatfield
 
 ## Redshifts
 
-**ZphHBbest:**
+**ZphTemp:** Template-based photo-zs calculated using LePhare. LePhare is run twice once with galaxy templates and once with AGN templates to obtain two template-fitting-based photo-z pdfs.
+COSMOS SED template sets were used covering a range of galaxy morphologies (E, S0, Sa, Sb, Sc, Sd, Sdm) in rest-frame wavelengths covering optical and near-infrared. 
+Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, Astrophysical Journal, 690, 1250*). 
 
-**ZphMLbest:**
+**ZphMLbest:** GPz is a supervised machine learning algorithm developed for the problem of calculating photometric redshifts. The training data for the algorithm consists of sources with photometry and spectroscopic redshifts, from which the model then makes predictions for data with no spectroscopic redshift. Validation data is re-weighted to be closer to the target data. The colour-magnitude space is divided up into regions where each is modelled separately. The data is also re-sampled many times based on the uncertainties within the photometry.
 
-**ZphTemp:** 
+**ZphHBbest:** The Hierarchical Bayesian (HB) model seeks to combine the pdfs from n different redshift estimates to achieve a more accurate consensus. A HB model combines the galaxy and AGN template pdfs to produce a 'best' template-fitting redshift estimate pdf, which is then combined with the machine learning pdf, for selection of the mode as the best redshift.
 
 ****
 
