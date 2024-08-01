@@ -1,0 +1,19 @@
+**Summary**
+
+A catalogue of photometric redshift estimates for 2.7 million sources in the COSMOS and XMM-LSS extragalactic fields. Both optical and near-infrared photomet ry is used for the calculation of the estimates (u, g, r, i, z, y, Y, J, H, Ks). Three sets of photometric redshift estimates (alongside the photometry) are included in the catalogue: i) calculated using template fitting, ii) calculated using machine learning, and iii) a hybrid method that seeks to combine i) and ii).
+
+COSMOS and XMM-LSS are two well studied deep extragalactic fields with a rich range of multiwavelength data. Here we present calculations of photometric reds hifts in the fields based on deep optical and near-infrared data. Identical procedures were used to extract the photometry across all the data - the data is thus very homogenous across the two fields.
+
+The photometry used spans 10 filters; u (Canada-France-Hawaii telescope Large Area U-band Deep Survey, CLAUDS, for both COSMOS and the wider area XMM-LSS), grizy (Hyper Suprime-Cam Subaru Strategic Program, HSC-SSP, for both COSMOS and XMM-LSS) and YJHKs (Visible and Infrared Survey Telescope for Astronomy, VI STA, VISTA Deep Extragalactic Observations, VIDEO for XMM-LSS, and UltraVISTA for COSMOS). The photometric depths in the COSMOS (XMM-LSS) field are u=27.0 (=26.9), g=27.2 (=27.0), r=26.8 (=26.5), i=26.6 (=26.4), z=25.9 (=26.3), yHSC=25.5 (=25.6), YVISTA=25.5 (=25.2), J=25.3 (=24.7), H=25.0 (=24.3) and Ks=24.8 (=23.9). Depths are not quite identical for the three VISTA tiles in XMM-LSS; here the deepest data value is quoted.
+
+Photometric redshifts are calculated in three ways: i) Using Template-fitting with LePhare (as per Adams et al., 2020MNRAS.494.1771A) ii) Using machine learning with GPz (as per Hatfield et al., 2020MNRAS.498.5498H) iii) Using a Hierarchical Bayesian model to combine i) and ii) (as per Duncan et al., 2018MNRAS.477.5177D)
+
+The relative merits of the three methods are discussed and evaluated in Hatfield et al. (2020MNRAS.498.5498H), but in general iii) is found to perform best and take the best aspects of approaches i) and ii).
+
+**Coverage**
+
+**Redshifts**
+
+****
+
+
