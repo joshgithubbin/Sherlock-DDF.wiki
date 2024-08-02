@@ -20,3 +20,6 @@
 
 
 
+spectroscopic, photometric, optical IR (imaging), x-ray sources, radio sources
+
+
