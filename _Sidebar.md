@@ -1,4 +1,4 @@
-* [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Home)
+[Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Home)
 <details>
   <summary>Catalogues</summary>
   <ul>
