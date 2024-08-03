@@ -18,8 +18,6 @@
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Farmer-catalog">The COSMOS2020 Farmer catalog</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
 
-
-https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Classic-catalog
   </ul>
 </details>
 
