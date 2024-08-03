@@ -16,8 +16,13 @@ Source detection and multiwavelength photometry are performed for 1.7 million so
 
 ## Redshifts
 
-**Z:** Brief summary of redshift metric
+**Ezzphot:** Brief summary of redshift metric
 
+**lpzBEST:** Brief summary of redshift metric
+
+**lpzp2:** Brief summary of redshift metric
+
+**EZzp025, EZzp160, EZzp500, EZzp840, EZzp975:** Brief summary of redshift metric
 
 ****
 
