@@ -10,6 +10,7 @@
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-160-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 160 μm Observations of the COSMOS Field</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-70-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 70 μm Observations of the COSMOS Field</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/zCOSMOS%E2%80%90bright-catalog,-DR3">zCOSMOS‐bright catalog, DR3</a></li>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/ZFIRE-v1.0-data-release">ZFIRE v1.0 data release</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
 
 
