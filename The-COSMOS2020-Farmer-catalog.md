@@ -18,7 +18,7 @@ Source detection and multiwavelength photometry are performed for 1.7 million so
 
 **Ezzphot:** Brief summary of redshift metric
 
-**lpzBEST:** Brief summary of redshift metric
+**lpzBEST:** The first set of photo-z is computed following the same method in Laigle et al. (2016). Both galaxy and stellar templates are fitted to the observed photometry using the code LePhare (Arnouts et al. 2002; Ilbert et al. 2006) with the same configuration as Ilbert et al. (2013).
 
 **lpzp2:** Brief summary of redshift metric
 
