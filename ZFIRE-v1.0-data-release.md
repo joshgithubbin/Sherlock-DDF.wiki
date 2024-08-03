@@ -11,9 +11,14 @@ Between 2013 and 2016 15 MOSFIRE nights were awarded to the ZFIRE program by a c
 
 ## Coverage
 
-**FIELD:** 233 objects within 2 degrees of pointing
+**COSMOS:** 233 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-ZFIRE-1.png?raw=true)
+
+
+**XMM-LSS:** 91 objects within 2 degrees of pointing
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS-ZFIRE-0.png?raw=true)
 
 **Published:** June 2017
 
