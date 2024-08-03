@@ -14,8 +14,12 @@
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/FMOS%E2%80%90COSMOS-survey-III.-0.7-z-2.5-galaxies">FMOS‐COSMOS survey III. 0.7 z 2.5 galaxies</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA%E2%80%90COSMOS-3-GHz-Large-Project">VLA‐COSMOS 3 GHz Large Project</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-catalogue.-Version-II">XMM‐LSS catalogue. Version II</a></li>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Classic-catalog">The COSMOS2020 Classic catalog</a></li>
+    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Farmer-catalog">The COSMOS2020 Farmer catalog</a></li>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
 
+
+https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Classic-catalog
   </ul>
 </details>
 
