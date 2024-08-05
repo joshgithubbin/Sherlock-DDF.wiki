@@ -12,6 +12,7 @@ The code depends on two .csv files:
 For each catalogue the code plots any DDF containing observations in the dataset, the number of observations in the field and the radius of the field. If a *Best Z* value is given in Catalogue_List.csv also saved will be a histogram displaying the redshift distribution. These outputs will be saved in the *Plots* folder.
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS-Hatfield-XMM.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_Hatfield-XMM_histogram.png?raw=true)
 
 **Running**
 
