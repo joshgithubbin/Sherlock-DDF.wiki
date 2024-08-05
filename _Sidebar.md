@@ -19,9 +19,10 @@
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
 
   </ul>
+</details>
+<details>
   <summary>User Guides</summary>
   <ul>
   </ul>
-
-</details>
+</details
 
