@@ -35,7 +35,7 @@ Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, A
 
 
 <details>
-<summary>Catalogue Schema </summary>
+<summary>## Catalogue Schema </summary>
 
 </details>
 ****
