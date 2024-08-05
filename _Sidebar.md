@@ -23,6 +23,7 @@
 <details>
   <summary>User Guides</summary>
   <ul>
+     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogue-Plotting">Catalogue Plotting</a></li>
   </ul>
 </details
 
