@@ -18,6 +18,11 @@
 
 **Z:** Brief summary of redshift metric
 
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+
+</details>
 
 ****
 
