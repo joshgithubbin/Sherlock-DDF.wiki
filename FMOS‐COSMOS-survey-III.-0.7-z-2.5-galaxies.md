@@ -33,6 +33,7 @@ The increase in the quality flag from a "3" to a "4" is usually the result of ha
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
+
 | Bytes | Format | Units        | Label   | Explanations                                                                                                      |
 |-------|--------|--------------|---------|------------------------------------------------------------------------------------------------------------------|
 | 1-5   | A5     | ---          | ---     | [FMOS_]                                                                                                          |
