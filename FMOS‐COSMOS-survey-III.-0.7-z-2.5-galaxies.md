@@ -30,6 +30,40 @@ The increase in the quality flag from a "3" to a "4" is usually the result of ha
 
 **zCOS:** Redshift measurement from zCOSMOS-deep.
 
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+| Bytes | Format | Units        | Label   | Explanations                                                                                                      |
+|-------|--------|--------------|---------|------------------------------------------------------------------------------------------------------------------|
+| 1-5   | A5     | ---          | ---     | [FMOS_]                                                                                                          |
+| 6-21  | A16    | ---          | FMOS    | FMOS unique identifier (JHHMMSS.s+DDMMSS)                                                                       |
+| 23-31 | F9.5   | deg          | RAdeg   | Right Ascension in decimal degrees (J2000)                                                                       |
+| 33-39 | F7.5   | deg          | DEdeg   | Declination in decimal degrees (J2000)                                                                          |
+| 41-47 | F7.3   | ---          | z       | [0.7/2.5]?=-99 Best measurement of redshift                                                                      |
+| 49    | I1     | ---          | q_z     | [0/4] Quality flag for z (z>=2: highly reliable; 0=no emission line detected) (1)                                 |
+| 51    | A1     | ---          | l_FHa   | Limit flag on FHa (2)                                                                                           |
+| 52-58 | F7.3   | 10^-17 mW/m² | FHa     | [0.3/23.3]?=-99 Observed Hα flux (3)                                                                            |
+| 60-65 | F6.2   | ---          | SNHa    | [1.5/37.1]?=-99 S/N of observed Hα flux                                                                         |
+| 67-73 | F7.2   | km/s         | FWHMHa  | [42/1099]?=-99 Velocity FWHM of Hα line (4)                                                                      |
+| 75-80 | F6.2   | km/s         | e_FWHMHa| ?=-99 The 1σ error in FWHMHa                                                                                      |
+| 82    | A1     | ---          | l_FNII  | Limit flag on FNII (2)                                                                                          |
+| 83-89 | F7.3   | 10^-17 mW/m² | FNII    | [0.2/24]?=-99 Observed [NII] (6584Å) flux (3)                                                                   |
+| 91-96 | F6.2   | ---          | SNNII   | [1.5/18.1]?=-99 S/N of observed [NII] (6584Å) flux                                                               |
+| 98-103| F6.2   | ---          | ApCor1  | [1.1/5.6]?=-99 Aperture correction factor (5)                                                                    |
+| 105   | A1     | ---          | l_FHb   | Limit flag on FHb (2)                                                                                           |
+| 106-112| F7.3  | 10^-17 mW/m² | FHb     | [0.3/19.8]?=-99 Observed Hβ flux (3)                                                                            |
+| 114-119| F6.2  | ---          | SNHb    | [1.5/14]?=-99 S/N of observed Hβ flux                                                                           |
+| 121   | A1     | ---          | l_FOIII | Limit flag on FOIII (2)                                                                                         |
+| 122-128| F7.3  | 10^-17 mW/m² | FOIII   | [0.3/36]?=-99 Observed [OIII] (5007Å) flux (3)                                                                  |
+| 130-135| F6.2  | ---          | SNOIII  | [1.6/46]?=-99 S/N of observed [OIII] (5007Å) flux                                                               |
+| 137-142| F6.2  | ---          | ApCor2  | [1.4/6.3]?=-99 Aperture correction factor (6)                                                                    |
+| 144-150| F7.3  | ---          | zCOS    | [0/3.4]?=-99 Redshift measurement from zCOSMOS-deep                                                              |
+| 152-156| F5.1  | ---          | q_zCOS  | [0/22.5]?=-99 Quality flag for zCOS (7)                                                                          |
+
+
+</details>
+
+
 ****
 
 
