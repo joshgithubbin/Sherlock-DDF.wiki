@@ -41,6 +41,10 @@
 
 </details>
 
+## Unsorted Catalogues
+<details>
+<summary>Collapse Table </summary>
+
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
 | SPITZER 70 μm OBSERVATIONS OF THE COSMOS FIELD  | SPITZER 70 AND 160 μm OBSERVATIONS OF THE COSMOS FIELD                                  | J/AJ/138/1261    | Vizier | 0         | 10.1088/0004-6256/138/5/1261 | None                                                                          |          | [Link](https://ui.adsabs.harvard.edu/abs/2009AJ....138.1261F/abstract) |
@@ -53,8 +57,9 @@
 | FMOS-COSMOS survey III. 0.7<z<2.5 galaxies      | THE FMOS-COSMOS SURVEY OF STAR-FORMING GALAXIES AT z ∼ 1.6. III. SURVEY DESIGN, ...     | J/ApJS/220/1     | Vizier | 0         | 10.26093/cds/vizier.22200012 | ["z","zCOS"]                                                                  |          | [Link](https://ui.adsabs.harvard.edu/abs/2015yCat..22200012S/abstract) |
 | VLA-COSMOS 3 GHz Large Project                  | The VLA-COSMOS 3 GHz Large Project: Continuum data and source catalog release           | J/A+A/602/A1     | Vizier | 0         | 10.26093/cds/vizier.36020001 | None                                                                          |          | [Link](https://ui.adsabs.harvard.edu/abs/2016yCat..36020001S/abstract) |
 | XMM-LSS catalogue. Version II                   | The XMM-Large Scale Structure catalogue - II. X-ray sources and associated multi...     | J/MNRAS/429/1652 | Vizier | 0         | 10.1093/mnras/sts453         | None                                                                          |          | [Link](https://ui.adsabs.harvard.edu/abs/2013yCat..74291652C/abstract) |
-| None                                            | The VIMOS Ultra-Deep Survey: ~10 000 galaxies with spectroscopic redshifts to study...  | None             | Simbad | None      | None                         | None                                                                          |          | None                                                                   |
-
+| None                                            | The VIMOS Ultra-Deep Survey: ~10 000 galaxies with spectroscopic redshifts to study...  | None             | Simbad | None      | None                         | None                                                                          |          | None     
+                                                              |
+</details>
 
 
 spectroscopic, photometric, optical IR (imaging), x-ray sources, radio sources
