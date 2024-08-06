@@ -1,5 +1,40 @@
 ### Catalogue Directory
 
+## Spectroscopic Redshift Catalogues
+<details>
+<summary>Collapse Table </summary>
+
+
+</details>
+
+## Photometric Redshift Catalogues
+<details>
+<summary>Collapse Table </summary>
+
+
+</details>
+
+## Optical-IR Catalogues
+<details>
+<summary>Collapse Table </summary>
+
+
+</details>
+
+## X-Ray Source Catalogues
+<details>
+<summary>Collapse Table </summary>
+
+
+</details>
+
+## Radio Source Catalogues
+<details>
+<summary>Collapse Table </summary>
+
+
+</details>
+
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
 | Photometric Redshifts in XMM-LSS                | Hybrid photometric redshifts for sources in the COSMOS and XMM-LSS fields               | J/MNRAS/513/3719 | Vizier | 0         | 10.1093/mnras/stac1042       | ["zphHBbest","zphMLbest","zphTemp"]                                           |          | [Link](https://ui.adsabs.harvard.edu/abs/2022yCat..75133719H/abstract) |
