@@ -8,6 +8,7 @@
 | ZFIRE v1.0 data release                         | ZFIRE: A KECK/MOSFIRE SPECTROSCOPIC SURVEY OF GALAXIES IN RICH ENVIRONMENTS AT z ∼ 2    | J/ApJ/828/21     | Vizier | 0         | 10.26093/cds/vizier.18280021 | ["zsp"]                                                                       |          | [Link](https://ui.adsabs.harvard.edu/abs/2017yCat..18280021N/abstract) |
 | ZFIRE v1.0 data release                         | ZFIRE: A KECK/MOSFIRE SPECTROSCOPIC SURVEY OF GALAXIES IN RICH ENVIRONMENTS AT z ∼ 2    | J/ApJ/828/21     | Vizier | 1         | 10.26093/cds/vizier.18280021 | ["zsp"]                                                                       |          | [Link](https://ui.adsabs.harvard.edu/abs/2017yCat..18280021N/abstract) |
 | zCOSMOS-bright catalog, DR3                     | zCOSMOS: A LARGE VLT/VIMOS REDSHIFT SURVEY COVERING 0 < z < 3 IN THE COSMOS FIELD       | J/ApJS/172/70    | Vizier | 0         | 10.26093/cds/vizier.21720070 | ["z"]                                                                         |          | [Link](https://ui.adsabs.harvard.edu/abs/2023yCat..21720070L/abstract) |
+| FMOS-COSMOS survey III. 0.7<z<2.5 galaxies      | THE FMOS-COSMOS SURVEY OF STAR-FORMING GALAXIES AT z ∼ 1.6. III. SURVEY DESIGN, ...     | J/ApJS/220/1     | Vizier | 0         | 10.26093/cds/vizier.22200012 | ["z","zCOS"]                                                                  |          | [Link](https://ui.adsabs.harvard.edu/abs/2015yCat..22200012S/abstract) |
 
 </details>
 
