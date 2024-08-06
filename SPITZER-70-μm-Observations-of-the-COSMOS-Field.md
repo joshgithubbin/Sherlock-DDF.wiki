@@ -21,6 +21,24 @@ The MIPS S-COSMOS observations were carried out in four campaigns from 2006 Janu
 
 **No Redshifts.**
 
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+
+| Bytes | Format | Units | Label   | Explanations                                                                             |
+|-------|--------|-------|---------|-----------------------------------------------------------------------------------------|
+| 1-9   | A9     | ---   | ---     | [SCOSMOS70]                                                                             |
+| 11-26 | A16    | ---   | SCOSMOS70 | Source Name (JHHMMSS.s+DDMMSS)                                                            |
+| 28-37 | F10.6  | deg   | RAdeg   | Right Ascension in decimal degrees (J2000)                                               |
+| 39-46 | F8.6   | deg   | DEdeg   | Declination in decimal degrees (J2000)                                                   |
+| 48-50 | F3.1   | arcsec| e_pos  | The 2σ radial positional error                                                             |
+| 52-56 | F5.1   | mJy   | S70    | Total Spitzer/MIPS 70 micron band flux density                                           |
+| 58-62 | F5.1   | mJy   | e_S70  | The 1σ error on S70 (1)                                                                   |
+| 64-67 | F4.1   | ---   | SNR    | Signal-to-Noise Ratio of the source peak                                                  |
+| 69-70 | A2     | ---   | Flag   | [ap ] Measurement method flag (2)                                                         |
+
+</details>
+
 
 ****
 
