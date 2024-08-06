@@ -32,6 +32,8 @@ Between 2013 and 2016 15 MOSFIRE nights were awarded to the ZFIRE program by a c
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes | Format | Units        | Label     | Explanations                                                                                                 |
+|-------|--------|--------------|-----------|-------------------------------------------------------------------------------------------------------------|
 | 1-5   | I5     | ---          | Name      | [66/46922] Unique ZFIRE identifier (OBJECT_ID)                                                              |
 | 6     | A1     | ---          | m_Name    | [bc ] b,c: other measurements on the object                                                                 |
 | 8-18  | F11.7  | deg          | RAdeg     | Right ascension (J2000)                                                                                      |
@@ -61,6 +63,7 @@ Between 2013 and 2016 15 MOSFIRE nights were awarded to the ZFIRE program by a c
 | 199-205| F7.3  | 10^-20 W/m²  | FOII      | [0.05/247]? Emission line [OII] flux (5)                                                                    |
 | 207-215| F9.3  | 10^-20 W/m²  | e_FOII    | [0/65093]? FOII uncertainty (5)(6)                                                                         |
 | 217-221| F5.3  | 10^-20 W/m²  | FOIIlim   | [0/3]? 1σ upper limit for the [OII] flux detection (5)                                                     |
+
 </details>
 
 ****
