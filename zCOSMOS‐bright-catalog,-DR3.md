@@ -38,6 +38,25 @@ Class 9: These are a special case involving a single narrow strong isolated emis
 
 Class +10: Adding a 10 to the Class signifies a broad-line AGN.
 
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+
+| Bytes | Format | Units | Label    | Explanations                                                                                       |
+|-------|--------|-------|----------|---------------------------------------------------------------------------------------------------|
+| 1-6   | I6     | ---   | zCOSMOS  | [700137/960004] zCOSMOS identification number (OBJECT_ID)                                          |
+| 8-17  | F10.6  | deg   | RAdeg    | Right ascension (J2000) (RAJ2000)                                                                 |
+| 19-26 | F8.6   | deg   | DEdeg    | Declination (J2000) (DEJ2000)                                                                     |
+| 28-33 | F6.4   | ---   | z        | ?=- Redshift (REDSHIFT)                                                                          |
+| 35-39 | F5.1   | ---   | CC       | Confidence class (CC) (1)                                                                        |
+| 41-45 | F5.2   | mag   | Imag     | Selection mag F814W AB (IMAG_AB)                                                                 |
+| 47-48 | I2     | ---   | FlagS    | [-1/1] Flag for satisfying bright sample selection (FLAG_S)                                       |
+| 50    | I1     | ---   | FlagX    | [0/2] Flag for X-ray selection (FLAG_X)                                                           |
+| 52    | I1     | ---   | FlagR    | [0/2] Flag for radio selection (FLAG_R)                                                           |
+| 54    | I1     | ---   | FlagUV   | [0/2] Flag for UV selection (FLAG_UV)                                                             |
+| 56-107| A52    | ---   | FileName | Name of the spectrum fits file in subdirectory sp (FILENAME)                                      |
+
+</details>
 
 ****
 
