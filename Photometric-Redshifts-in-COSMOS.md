@@ -36,6 +36,7 @@ Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, A
 ## Catalogue Schema
 <details>
 <summary>## Collapse Table </summary>
+
 | Bytes    | Format  | Units    | Label       | Explanations                                                             |
 |----------|---------|----------|-------------|--------------------------------------------------------------------------|
 | 1-18     | F18.14  | deg      | RAdeg       | Celestial right ascension (J2000) (RA2000)                               |
