@@ -25,6 +25,30 @@ Catalog date: 21-Mar-2016 Source extractor: BLOBCAT v1.2 (http://blobcat.sourcef
 
 **No redshift values in catalogue.**
 
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+
+| Bytes | Format | Units      | Label     | Explanations                                                                                                 |
+|-------|--------|------------|-----------|-------------------------------------------------------------------------------------------------------------|
+| 2-6   | I5     | ---        | ID        | Numerical ID of the source (1)                                                                              |
+| 8-17  | A10    | ---        | ---       | [COSMOSVLA3]                                                                                                |
+| 19-37 | A19    | ---        | COSMOSVLA3| COSMOSVLA3 name (JHHMMSS.ss+DDMMSS.s)                                                                       |
+| 39-48 | F10.6  | deg        | RAdeg     | Right ascension (J2000)                                                                                    |
+| 50-54 | F5.3   | arcsec     | e_RAdeg   | ?=9.999 Positional error in RAdeg (4)                                                                       |
+| 56-63 | F8.6   | deg        | DEdeg     | Declination (J2000)                                                                                         |
+| 65-69 | F5.3   | arcsec     | e_DEdeg   | ?=9.999 Positional error in DEdeg (4)                                                                       |
+| 71-77 | F7.1   | uJy        | Flux      | Total integrated flux density at 3GHz (2)                                                                  |
+| 79-83 | F5.1   | uJy        | e_Flux    | ?=-99.0 Error on the total integrated flux density                                                           |
+| 85-89 | F5.2   | uJy/beam   | rms       | Local rms noise at the source position                                                                      |
+| 91-97 | F7.2   | ---        | SNR       | ?=-99.0 Signal-to-noise ratio (S/N) (5)                                                                     |
+| 99-103| I5     | ---        | Npix      | Number of pixels used for flux integration (3)                                                             |
+| 105   | I1     | ---        | Res       | [0/1] Resolved flag (1 for yes)                                                                             |
+| 107   | I1     | ---        | Multi     | [0/1] Multi-component flag (1 for yes)                                                                      |
+
+
+</details>
+
 
 ****
 
