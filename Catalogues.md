@@ -1,5 +1,3 @@
-### Catalogue Directory
-
 ## Spectroscopic Redshift Catalogues
 <details>
 <summary>Collapse Table </summary>
