@@ -33,6 +33,45 @@ Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, A
 
 **ZphHBbest:** The Hierarchical Bayesian (HB) model seeks to combine the pdfs from n different redshift estimates to achieve a more accurate consensus. A HB model combines the galaxy and AGN template pdfs to produce a 'best' template-fitting redshift estimate pdf, which is then combined with the machine learning pdf, for selection of the mode as the best redshift.
 
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+
+| Bytes   | Format  | Units    | Label       | Explanations                                                             |
+|---------|---------|----------|-------------|--------------------------------------------------------------------------|
+| 1-18    | F18.15  | deg      | RAdeg       | Celestial right ascension (J2000) (RA2000)                               |
+| 20-38   | F19.16  | deg      | DEdeg       | Celestial declination (J2000) (DEC2000)                                  |
+| 40-49   | E10.5   | ---      | zphMLbest   | Machine learning (GPz) based photometric redshift estimate (photo_z_ML_b) |
+| 51-58   | F8.6    | ---      | e_zphMLbest | Uncertainty on zphMLbest (photo_z_ML_e)                                  |
+| 60-80   | F21.19  | ---      | zphTemp     | Template fitting (LePhare) based photometric redshift estimate (photo_z_TEMP) |
+| 82-100  | F19.17  | ---      | e_zphTemp   | Uncertainty on zphTemp (photo_z_TEMP)                                    |
+| 102-122 | F21.19  | ---      | zphHBbest   | Hybrid (Hierarchical Bayesian combination) photometric redshift estimate (photo_z_HB_b) |
+| 124-145 | F22.18  | ---      | e_zphHBbest | ? Uncertainty on zphHBbest (photo_z_HB_e)                                |
+| 147     | I1      | ---      | Flag        | [0/1] Flag identifying quality of photo-z (flag) (G1)                    |
+| 149-172 | E24.1   | mW/m2/Hz | FCFHT-u     | ?=-99 u-band flux (from CFHT data) (flux_CFHT-u)                         |
+| 174-197 | E24.17  | mW/m2/Hz | FHSC-g      | ?=-99 g-band flux (from HSC data) (flux_HSC-G)                           |
+| 199-222 | E24.17  | mW/m2/Hz | FHSC-r      | ?=-99 r-band flux (from HSC data) (flux_HSC-R)                           |
+| 224-247 | E24.17  | mW/m2/Hz | FHSC-i      | ?=-99 i-band flux (from HSC data) (flux_HSC-I)                           |
+| 249-272 | E24.17  | mW/m2/Hz | FHSC-z      | ?=-99 z-band flux (from HSC data) (flux_HSC-Z)                           |
+| 274-297 | E24.17  | mW/m2/Hz | FHSC-y      | ?=-99 y-band flux (from HSC data) (flux_HSC-Y)                           |
+| 299-322 | E24.17  | mW/m2/Hz | FVISTA-Y    | ?=-99 Y-band flux (from VISTA data) (flux_VISTA_Y)                       |
+| 324-347 | E24.17  | mW/m2/Hz | FVISTA-J    | ?=-99 J-band flux (from VISTA data) (flux_VISTA_J)                       |
+| 349-372 | E24.17  | mW/m2/Hz | FVISTA-H    | ?=-99 H-band flux (from VISTA data) (flux_VISTA_H)                       |
+| 374-397 | E24.17  | mW/m2/Hz | FVISTA-Ks   | ?=-99 Ks-band flux (from VISTA data) (flux_VISTA_K)                      |
+| 399-421 | E23.17  | mW/m2/Hz | e_FCFHT-u   | ?=-99 Uncertainty on u-band flux (from CFHT data) (err_CFHT-u)           |
+| 423-445 | E23.17  | mW/m2/Hz | e_FHSC-g    | ?=-99 Uncertainty on g-band flux (from HSC data) (err_HSC-G)             |
+| 447-469 | E23.17  | mW/m2/Hz | e_FHSC-r    | ?=-99 Uncertainty on r-band flux (from HSC data) (err_HSC-R)             |
+| 471-493 | E23.17  | mW/m2/Hz | e_FHSC-i    | ?=-99 Uncertainty on i-band flux (from HSC data) (err_HSC-I)             |
+| 495-517 | E23.17  | mW/m2/Hz | e_FHSC-z    | ?=-99 Uncertainty on z-band flux (from HSC data) (err_HSC-Z)             |
+| 519-541 | E23.17  | mW/m2/Hz | e_FHSC-y    | ?=-99 Uncertainty on y-band flux (from HSC data) (err_HSC-Y)             |
+| 543-564 | E22.17  | mW/m2/Hz | e_FVISTA-Y  | ?=-99 Uncertainty on Y-band flux (from VISTA data) (err_VISTA_Y)         |
+| 566-587 | E22.17  | mW/m2/Hz | e_FVISTA-J  | ?=-99 Uncertainty on J-band flux (from VISTA data) (err_VISTA_J)         |
+| 589-610 | E22.17  | mW/m2/Hz | e_FVISTA-H  | ?=-99 Uncertainty on H-band flux (from VISTA data) (err_VISTA_H)         |
+| 612-633 | E22.17  | mW/m2/Hz | e_FVISTA-Ks | ?=-99 Uncertainty on Ks-band flux (from VISTA data) (err_VISTA_Ks)       |
+--------------------------------------------------------------------------------
+
+</details>
+
 ****
 
 
