@@ -25,9 +25,9 @@
   <summary>User Guides</summary>
   <ul>
      <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogue-Plotting">Catalogue Plotting</a></li>
-  </ul>
      <details>
-         <summary>Spectroscopic Redshift Catalogues</summary>
+         <li><summary>Spectroscopic Redshift Catalogues</summary></li>
      </details>
+  </ul>
 </details>
 
