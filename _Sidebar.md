@@ -3,21 +3,49 @@
   <summary>Catalogues</summary>
   <ul>
     <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogues">Catalogues</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-XMM%E2%80%90LSS">Photometric Redshifts in XMM-LSS</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-COSMOS">Photometric Redshifts in COSMOS</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-field.-New-XMM%E2%80%90Newton-point%E2%80%90source-cat.">The XMM-SERVS survey</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cosmic-web-of-galaxies-in-the-COSMOS-field">Cosmic Web of Galaxies in the COSMOS field</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-160-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 160 μm Observations of the COSMOS Field</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-70-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 70 μm Observations of the COSMOS Field</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/zCOSMOS%E2%80%90bright-catalog,-DR3">zCOSMOS‐bright catalog, DR3</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/ZFIRE-v1.0-data-release">ZFIRE v1.0 data release</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/FMOS%E2%80%90COSMOS-survey-III.-0.7-z-2.5-galaxies">FMOS‐COSMOS survey III. 0.7 z 2.5 galaxies</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA%E2%80%90COSMOS-3-GHz-Large-Project">VLA‐COSMOS 3 GHz Large Project</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-catalogue.-Version-II">XMM‐LSS catalogue. Version II</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Classic-catalog">The COSMOS2020 Classic catalog</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Farmer-catalog">The COSMOS2020 Farmer catalog</a></li>
-    <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
+<li><details>
+	<summary>Spectroscopic Redshift Catalogues</summary>
+	 	<ul>
 
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-field.-New-XMM%E2%80%90Newton-point%E2%80%90source-cat.">The XMM-SERVS survey</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/zCOSMOS%E2%80%90bright-catalog,-DR3">zCOSMOS‐bright catalog, DR3</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/ZFIRE-v1.0-data-release">ZFIRE v1.0 data release</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/FMOS%E2%80%90COSMOS-survey-III.-0.7-z-2.5-galaxies">FMOS‐COSMOS survey III. 0.7 z 2.5 galaxies</a></li>
+		</ul>
+</details></li>
+<li><details>
+	<summary>Photometric Redshift Catalogues</summary>
+	 	<ul>
+
+		The COSMOS2020 Farmer catalog
+		The COSMOS2020 Classic catalog
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-XMM%E2%80%90LSS">Photometric Redshifts in XMM-LSS</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-COSMOS">Photometric Redshifts in COSMOS</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cosmic-web-of-galaxies-in-the-COSMOS-field">Cosmic Web of Galaxies in the COSMOS field</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Classic-catalog">The COSMOS2020 Classic catalog</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Farmer-catalog">The COSMOS2020 Farmer catalog</a></li>
+		</ul>
+</details></li>
+<li><details>
+	<summary>Optical-IR Catalogues</summary>
+	 	<ul>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-70-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 70 μm Observations of the COSMOS Field</a></li>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-160-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 160 μm Observations of the COSMOS Field</a></li>
+		</ul>
+</details></li>
+<li><details>
+	<summary>X-Ray Source Catalogues</summary>
+	 	<ul>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-catalogue.-Version-II">XMM‐LSS catalogue. Version II</a></li>
+		</ul>
+</details></li>
+<li><details>
+	<summary>Radio Source Catalogues</summary>
+	 	<ul>
+		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA%E2%80%90COSMOS-3-GHz-Large-Project">VLA‐COSMOS 3 GHz Large Project</a></li>
+		</ul>
+</details></li>
+<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Template">Template</a></li>
   </ul>
 </details>
 
@@ -25,9 +53,6 @@
   <summary>User Guides</summary>
   <ul>
      <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogue-Plotting">Catalogue Plotting</a></li>
-     <li><details>
-         <summary>Spectroscopic Redshift Catalogues</summary>
-     </details></li>
   </ul>
 </details>
 
