@@ -43,7 +43,7 @@
 
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
-| XMM-LSS catalogue. Version II                   | The XMM-Large Scale Structure catalogue - II. X-ray sources and associated multi...     | J/MNRAS/429/1652 | Vizier | 0         | 10.1093/mnras/sts453         | None                                                                          |          | [Link](https://ui.adsabs.harvard.edu/abs/2013yCat..74291652C/abstract) |
+| XMM-LSS catalogue. Version II                   | The XMM-Large Scale Structure catalogue - II. X-ray sources and associated multi...     | J/MNRAS/429/1652 | Vizier | 0         | 10.1093/mnras/sts453         | None                                                                          |     6,446     | [Link](https://ui.adsabs.harvard.edu/abs/2013yCat..74291652C/abstract) |
 
 </details>
 
@@ -53,7 +53,7 @@
 
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
-| VLA-COSMOS 3 GHz Large Project                  | The VLA-COSMOS 3 GHz Large Project: Continuum data and source catalog release           | J/A+A/602/A1     | Vizier | 0         | 10.26093/cds/vizier.36020001 | None                                                                          |          | [Link](https://ui.adsabs.harvard.edu/abs/2016yCat..36020001S/abstract) |
+| VLA-COSMOS 3 GHz Large Project                  | The VLA-COSMOS 3 GHz Large Project: Continuum data and source catalog release           | J/A+A/602/A1     | Vizier | 0         | 10.26093/cds/vizier.36020001 | None                                                                          |  10,830    | [Link](https://ui.adsabs.harvard.edu/abs/2016yCat..36020001S/abstract) |
 
 </details>
 
