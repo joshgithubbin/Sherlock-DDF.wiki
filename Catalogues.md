@@ -46,6 +46,7 @@
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
 | XMM-LSS catalogue. Version II                   | The XMM-Large Scale Structure catalogue - II. X-ray sources and associated multi...     | J/MNRAS/429/1652 | Vizier | 0         | 10.1093/mnras/sts453         | None                                                                          |     6,446     | [Link](https://ui.adsabs.harvard.edu/abs/2013yCat..74291652C/abstract) |
+| XMM-Newton wide-field survey in COSMOS field    | The XMM-Newton wide-field survey in the COSMOS field. The point-like X-ray source catalogue | J/A+A/497/635  | Vizier | 0         | 10.26093/cds/vizier.34970635 | None             |     | [Link](https://ui.adsabs.harvard.edu/abs/2009A%26A...497..635C/abstract) |
 
 </details>
 
@@ -67,7 +68,6 @@
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
 | None                                            | The VIMOS Ultra-Deep Survey: ~10 000 galaxies with spectroscopic redshifts to study...  | None             | Simbad | None      | None                         | None                                                                          |          | None          |
 | CANDELS Multi-wavelength Catalogs               | Source Identification and Photometry in the CANDELS COSMOS Survey Field                 | J/ApJS/228/7     | Vizier | 2         | 10.3847/1538-4365/228/1/7    | None             |    | [Link](https://ui.adsabs.harvard.edu/abs/2017ApJS..228....7N/abstract) |
-| XMM-Newton wide-field survey in COSMOS field    | The XMM-Newton wide-field survey in the COSMOS field. The point-like X-ray source catalogue | J/A+A/497/635  | Vizier | 0         | 10.26093/cds/vizier.34970635 | None             |     | [Link](https://ui.adsabs.harvard.edu/abs/2009A%26A...497..635C/abstract) |
 </details>
 
 
