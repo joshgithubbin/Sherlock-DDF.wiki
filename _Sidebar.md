@@ -11,6 +11,7 @@
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/zCOSMOS%E2%80%90bright-catalog,-DR3">zCOSMOS‐bright catalog, DR3</a></li>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/ZFIRE-v1.0-data-release">ZFIRE v1.0 data release</a></li>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/FMOS%E2%80%90COSMOS-survey-III.-0.7-z-2.5-galaxies">FMOS‐COSMOS survey III. 0.7 z 2.5 galaxies</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/AGN-candidates-in-the-COSMOS-field">AGN Candidates in the COSMOS Field</a></li>
 		</ul>
 </details></li>
 <li><details>
