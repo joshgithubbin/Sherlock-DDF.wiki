@@ -99,6 +99,41 @@ It is important to pay attention to the flag columns at the end of the catalog. 
 | 471   | I1      | ---       | zMask   | z+ image mask (6)                                                                                                                                   |
 | 473   | I1      | ---       | blFlag  | [0/1] de-blended or false detection (7)                                                                                                            |
 
+Note (1): Flag for the total magnitude measurement as follows:
+      1 = Subaru i+
+      2 = CFHT i*
+     -1 = No valid total magnitude
+
+Note (2): Photometric type of the object as described in Mobasher et al.
+          (2007ApJS..172..117M):
+      1 = El;
+      2 = Sbc;
+      3 = Scd;
+      4 = Irr;
+      5 = SB3;
+      6 = SB2.
+     Non integer values indicate a type between the integer types.
+
+Note (3): See Mobasher et al. (2007ApJS..172..117M) for details.
+
+Note (4): D95 parameter from Mobasher et al. (2007ApJS..172..117M) defined
+     as the ratio of the 95% confidence interval to the best fit redshift.
+
+Note (5): From Capak et al. (2007, Cat. J/AJ/127/180).
+
+Note (6): Area of the photometry aperture in square arcseconds which falls
+     into a masked area on the image. Please refer to the text above in
+     the "Description" section for more information on masks and flags.
+
+Note (7): 0 indicates a good detection;
+     a value of 1 indicates a problematic detection, see Capak et al.
+     (2007, Cat. J/AJ/127/180) for details.
+
+Note (8): 99. or -99. when no data.
+     Filter Subaru NB816: {lambda}_c_=8154{AA}, {Delta}{lambda}(FWHM)=120{AA}
+
+Note (9): Value>20 indicates no measurements.
+
 </details>
 
 ****
