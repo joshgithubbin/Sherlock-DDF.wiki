@@ -21,6 +21,7 @@
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cosmic-web-of-galaxies-in-the-COSMOS-field">Cosmic Web of Galaxies in the COSMOS field</a></li>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Classic-catalog">The COSMOS2020 Classic catalog</a></li>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS2020-Farmer-catalog">The COSMOS2020 Farmer catalog</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS-Multi%E2%80%90Wavelength-Photometry-Catalog">COSMOS Multi‐Wavelength Photometry Catalog</a></li>
 		</ul>
 </details></li>
 <li><details>
