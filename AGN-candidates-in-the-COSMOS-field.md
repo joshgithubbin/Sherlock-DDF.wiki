@@ -3,7 +3,7 @@
 
 ## Summary
 
-Spectroscopic redshifts for the first 466 X-ray- and radio-selected AGN targets in the 2 deg2 COSMOS field. Spectra were obtained with the IMACS instrument on the Magellan (Baade) telescope, using the nod-and-shuffle technique. We identify a variety of type 1 and type 2 AGNs, as well as red galaxies with no emission lines. Our redshift yield is 72% down to iAB=24, although the yield is >90% for iAB<22. We expect the completeness to increase as the survey continues. When our survey is complete and additional redshifts from the zCOSMOS project are included, we anticipate ~1100 AGNs with redshifts over the entire COSMOS field. Our redshift survey is consistent with an obscured AGN population that peaks at z~0.7, although further work is necessary to disentangle the selection effects.
+Spectroscopic redshifts for the first 466 X-ray- and radio-selected AGN targets in the 2 deg2 COSMOS field. Spectra were obtained with the IMACS instrument on the Magellan (Baade) telescope, using the nod-and-shuffle technique. We identify a variety of type 1 and type 2 AGNs, as well as red galaxies with no emission lines. Our redshift yield is 72% down to iAB=24, although the yield is >90% for iAB<22. We expect the completeness to increase as the survey continues. When our survey is complete and additional redshifts from the zCOSMOS project are included, we anticipate approximately 1100 AGNs with redshifts over the entire COSMOS field. Our redshift survey is consistent with an obscured AGN population that peaks at z=0.7, although further work is necessary to disentangle the selection effects.
 
 Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the Space Telescope Science Institute, which is operated by AURA, Inc., under NASA contract NAS 5-26555 and based on data collected at the Magellan Telescope, which is operated by the Carnegie Observatories.
 
@@ -45,6 +45,26 @@ A larger version of this catalogue should exist...its whereabouts are unknown!
 | 95     | A1     | ---   | n_e_z   | [b] Manually assigned e_z (3)                                         |
 | 97     | A1     | ---   | zconf   | Confidence note on z (4)   
 
+Note (1): Source type as follows:
+     q1 = Type 1 AGN
+     q2 = Type 2 AGN
+      e = red galaxy
+    q2e = Type 2 AGN and red galaxy hybrid
+  mstar = M-type stars
+      ? = questionable classification
+     q? = blue continua but no obvious emission lines
+     e? = red  continua and no emission or absorption lines
+Note (2): 'c' indicates that these zconf=2 Type 1 AGN had their  redshifts
+     manually adjusted to be more consistent with  their u*(CFHT)-B(Subaru)
+     and V(Subaru)-r(Subaru) colors.
+Note (3): 'b' indicates objects with a manually assigned redshift error
+     derived from the 5-pixel spectral resolution.
+Note (4): Note on zconf as follows:
+      1 = redshift is considered unambiguous 
+      2 = only one line fit or the redshift comes strictly from a 
+          well-fit continuum shape over the entire spectral range 
+      ? = signal-to-noise of the object spectrum was too low for 
+          a redshift to be determined
 </details>
 
 ****
