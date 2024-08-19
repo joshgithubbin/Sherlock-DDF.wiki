@@ -63,8 +63,7 @@
 
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
-| None                                            | The VIMOS Ultra-Deep Survey: ~10 000 galaxies with spectroscopic redshifts to study...  | None             | Simbad | None      | None                         | None                                                                          |          | None     
-                                                              |
+| None                                            | The VIMOS Ultra-Deep Survey: ~10 000 galaxies with spectroscopic redshifts to study...  | None             | Simbad | None      | None                         | None                                                                          |          | None          |
 </details>
 
 
