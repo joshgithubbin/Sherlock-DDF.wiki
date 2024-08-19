@@ -16,11 +16,11 @@ It is important to pay attention to the flag columns at the end of the catalog. 
 
 ## Coverage
 
-**FIELD:** i objects within j degrees of pointing
+**COSMOS:** 438,226 objects within 2 degrees of pointing
 
-![]()
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-Photometry.png?raw=true)
 
-**Published:** Month YYYY
+**Published:** September 2007
 
 
 
