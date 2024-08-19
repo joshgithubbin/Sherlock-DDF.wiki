@@ -1,0 +1,52 @@
+**Reference paper:** https://ui.adsabs.harvard.edu/abs/2007ApJS..172..383T/abstract
+
+
+## Summary
+
+Spectroscopic redshifts for the first 466 X-ray- and radio-selected AGN targets in the 2 deg2 COSMOS field. Spectra were obtained with the IMACS instrument on the Magellan (Baade) telescope, using the nod-and-shuffle technique. We identify a variety of type 1 and type 2 AGNs, as well as red galaxies with no emission lines. Our redshift yield is 72% down to iAB=24, although the yield is >90% for iAB<22. We expect the completeness to increase as the survey continues. When our survey is complete and additional redshifts from the zCOSMOS project are included, we anticipate ~1100 AGNs with redshifts over the entire COSMOS field. Our redshift survey is consistent with an obscured AGN population that peaks at z~0.7, although further work is necessary to disentangle the selection effects.
+
+Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the Space Telescope Science Institute, which is operated by AURA, Inc., under NASA contract NAS 5-26555 and based on data collected at the Magellan Telescope, which is operated by the Carnegie Observatories.
+
+## Coverage
+
+**COSMOS:** 466 objects within 2 degrees of pointing
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-AGN.png?raw=true)
+
+**Published:** March 2008
+
+
+
+## Redshifts
+
+**z:** Spectroscopic redshift. 
+
+## Other notes
+
+A larger version of this catalogue should exist...its whereabouts are unknown!
+
+## Catalogue Schema
+<details>
+<summary>Collapse Table </summary>
+
+| Bytes  | Format | Units | Label   | Explanations                                                         |
+|--------|--------|-------|---------|----------------------------------------------------------------------|
+| 1-  6  | A6     | ---   | ---     | [COSMOS]                                                             |
+| 8- 26  | A19    | ---   | [TIM2007] | Object name (JHHMMSS.ss+DDMMSS.s), [TIM2007] JHHMMSS.ss+DDMMSS.s in Simbad |
+| 28- 38 | F11.7  | deg   | RAdeg   | Right Ascension in decimal degrees (J2000)                           |
+| 40- 48 | F9.7   | deg   | DEdeg   | Declination in decimal degrees (J2000)                               |
+| 50- 54 | F5.2   | ---   | imag    | HST/ACS i band AB magnitude                                           |
+| 56- 61 | F6.2   | ---   | S/N     | Signal-to-noise                                                       |
+| 63- 67 | I5     | ---   | Texp    | Exposure time                                                         |
+| 69- 73 | A5     | ---   | Type    | Source classification (1)                                            |
+| 75- 82 | F8.5   | ---   | z       | ?=-1.00000 Redshift                                                   |
+| 84     | A1     | ---   | n_z     | [c] Manually assigned z (2)                                           |
+| 86- 93 | F8.5   | ---   | e_z     | ?=-1.00000 The 1σ error in z                                         |
+| 95     | A1     | ---   | n_e_z   | [b] Manually assigned e_z (3)                                         |
+| 97     | A1     | ---   | zconf   | Confidence note on z (4)   
+
+</details>
+
+****
+
+
