@@ -37,6 +37,7 @@
 	<summary>X-Ray Source Catalogues</summary>
 	 	<ul>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90LSS-catalogue.-Version-II">XMM‐LSS catalogue. Version II</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90Newton-wide%E2%80%90field-survey-in-COSMOS-field">XMM-Newton wide-field survey in COSMOS field</a></li>
 		</ul>
 </details></li>
 <li><details>
