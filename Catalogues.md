@@ -10,7 +10,7 @@
 | zCOSMOS-bright catalog, DR3                     | zCOSMOS: A LARGE VLT/VIMOS REDSHIFT SURVEY COVERING 0 < z < 3 IN THE COSMOS FIELD       | J/ApJS/172/70    | Vizier | 0         | 10.26093/cds/vizier.21720070 | ["z"]                                                                         |   20,689 | [Link](https://ui.adsabs.harvard.edu/abs/2023yCat..21720070L/abstract) |
 | FMOS-COSMOS survey III. 0.7<z<2.5 galaxies      | THE FMOS-COSMOS SURVEY OF STAR-FORMING GALAXIES AT z ∼ 1.6. III. SURVEY DESIGN, ...     | J/ApJS/220/1     | Vizier | 0         | 10.26093/cds/vizier.22200012 | ["z","zCOS"]                                                                  |   1,153   | [Link](https://ui.adsabs.harvard.edu/abs/2015yCat..22200012S/abstract) |
 | AGN candidates in the COSMOS field              | Magellan Spectroscopy of AGN Candidates in the COSMOS Field                             | J/ApJS/172/383   | Vizier | 0         | 10.1086/516578               | z                | 466      | [Link](https://ui.adsabs.harvard.edu/abs/2007ApJS..172..383T/abstract) |
-
+| CANDELS Multi-wavelength Catalogs               | Source Identification and Photometry in the CANDELS COSMOS Survey Field                 | J/ApJS/228/7     | Vizier | 2         | 10.3847/1538-4365/228/1/7    | None             |    | [Link](https://ui.adsabs.harvard.edu/abs/2017ApJS..228....7N/abstract) |
 </details>
 
 ## Photometric Redshift Catalogues
@@ -67,7 +67,6 @@
 | Catalogue                                       | Paper                                                                                   | ID               | Source | Table No. | DOI                          | Z                                                                             | No. Rows | Link                                                                   |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------- | ------ | --------- | ---------------------------- | ----------------------------------------------------------------------------- | -------- | ---------------------------------------------------------------------- |
 | None                                            | The VIMOS Ultra-Deep Survey: ~10 000 galaxies with spectroscopic redshifts to study...  | None             | Simbad | None      | None                         | None                                                                          |          | None          |
-| CANDELS Multi-wavelength Catalogs               | Source Identification and Photometry in the CANDELS COSMOS Survey Field                 | J/ApJS/228/7     | Vizier | 2         | 10.3847/1538-4365/228/1/7    | None             |    | [Link](https://ui.adsabs.harvard.edu/abs/2017ApJS..228....7N/abstract) |
 </details>
 
 
