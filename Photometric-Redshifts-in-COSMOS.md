@@ -18,7 +18,7 @@ The relative merits of the three methods are discussed and evaluated in Hatfield
 **COSMOS:** 995,049 objects within 2 degrees of pointing
 
 ![](https://raw.githubusercontent.com/joshgithubbin/Sherlock-DDF/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-Hatfield-COSMOS.png)
-![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_Hatfield-COSMOS_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_Hatfield-COSMOS_stacked_histogram.png?raw=true)
 
 **Published:** August 2022
 
