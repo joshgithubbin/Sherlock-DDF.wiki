@@ -10,7 +10,7 @@ We present a spectroscopic survey of galaxies in the COSMOS field using the Fibe
 **FIELD:** 1153 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-FMOS-COSMOS.png?raw=true)
-![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_FMOS-COSMOS_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_FMOS-COSMOS_stacked_histogram.png?raw=true)
 
 
 **Published:** November 2015
