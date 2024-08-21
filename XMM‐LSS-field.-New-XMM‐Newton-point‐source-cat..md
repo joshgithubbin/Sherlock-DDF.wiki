@@ -7,7 +7,7 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 
 ## Coverage
 
-**FIELD:** 390,900 objects within 2 degrees of pointing
+**XMM-LSS:** 390,900 objects within 2 degrees of pointing
 
 ![](https://raw.githubusercontent.com/joshgithubbin/Sherlock-DDF/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS-XMM-SERVS.png)
 
