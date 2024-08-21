@@ -9,7 +9,7 @@ Source detection and multiwavelength photometry are performed for 1.7 million so
 **FIELD:** 1,720,700 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS2020-CLASSIC.png?raw=true)
-![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS2020-CLASSIC_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS2020-CLASSIC_stacked_histogram.png?raw=true)
 
 **Published:** June 2022
 
