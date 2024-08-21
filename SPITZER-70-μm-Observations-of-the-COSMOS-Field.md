@@ -9,7 +9,7 @@ The MIPS S-COSMOS observations were carried out in four campaigns from 2006 Janu
 
 ## Coverage
 
-**FIELD:** 499 objects within 2 degrees of pointing
+**COSMOS:** 499 objects within 2 degrees of pointing
 
 ![](https://raw.githubusercontent.com/joshgithubbin/Sherlock-DDF/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-SPITZER-70.png)
 
