@@ -10,7 +10,7 @@ This DR3 release is expected to be the final release of the zCOSMOS-bright spect
 
 ## Coverage
 
-**FIELD:** 20689 objects within 2 degrees of pointing
+**COSMOS:** 20689 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-zCOSMOS-DR3.png?raw=true)
 
