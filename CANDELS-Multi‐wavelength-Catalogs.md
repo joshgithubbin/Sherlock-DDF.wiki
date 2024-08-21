@@ -19,11 +19,17 @@ A multi-wavelength photometric catalog in the COSMOS field as part of the observ
 
 ## Redshifts
 
-None (see below).
+**zspec:** Calibrating spectroscopic redshifts were taken from the zCOSMOS catalogue; however, for training purposes, a larger sample of unpublished spectroscopic redshifts were used from zCOSMOS.
+
+**zphot:** The best recommended photometric redshift is the median of all methods outlined in the CANDELS catalogue paper, which included minimum chi squared and MCMC along with varying star formation histories. Calibrating spectroscopic redshifts were taken from the zCOSMOS catalogue; however, for training purposes, a larger sample of unpublished spectroscopic redshifts were used from zCOSMOS. The training redshifts were available over the range 0 < z < 1 and hence reported photometric redshifts are most reliable for that redshift range. 
+
+**zbest:** Best photometric or spectroscopic redshift, used in SED-fitting.
+
+**zCOSMOS:** COSMOS catalogue photometric redshift. 
 
 ## Additional Notes
 
-Independent catalogues require linking together - two containing redshift values. Need to write a piece of code to do this.
+Catalogue consists of three sub-tables merged together.
 
 ## Catalogue Schema
 <details>
