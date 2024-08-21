@@ -13,6 +13,8 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_XMM-SERVS_histogram.png?raw=true)
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_XMM-SERVS_stacked_histogram.png?raw=true)
+
 **Published:** July 2021
 
 
