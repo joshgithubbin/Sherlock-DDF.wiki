@@ -12,6 +12,7 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 **COSMOS:** 466 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-AGN.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_histogram.png?raw=true)
 
 **Published:** March 2008
 
