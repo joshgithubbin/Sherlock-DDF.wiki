@@ -11,7 +11,7 @@ This catalog supersedes the first version (J/MNRAS/382/279).
 
 ## Coverage
 
-**FIELD:** 6446 objects within 2 degrees of pointing
+**XMM-LSS:** 6446 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS-XMM-LSS.png?raw=true)
 
