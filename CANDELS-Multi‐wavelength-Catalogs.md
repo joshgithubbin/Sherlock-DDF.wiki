@@ -13,6 +13,8 @@ A multi-wavelength photometric catalog in the COSMOS field as part of the observ
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-CANDELS.png?raw=true)
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_CANDELS_histogram.png?raw=true)
+
 **Published:** March 2017
 
 
