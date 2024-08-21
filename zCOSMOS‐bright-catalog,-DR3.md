@@ -14,7 +14,7 @@ This DR3 release is expected to be the final release of the zCOSMOS-bright spect
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-zCOSMOS-DR3.png?raw=true)
 
-![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_zCOSMOS-DR3_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_zCOSMOS-DR3_stacked_histogram.png?raw=true)
 
 **Published:** June 2023
 
