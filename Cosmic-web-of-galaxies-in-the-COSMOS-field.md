@@ -7,7 +7,7 @@ We use a mass complete (log(M/{M}⊙ ) ≥slant 9.6) sample of galaxies with acc
 
 ## Coverage
 
-**FIELD:** 45,421 objects within 2 degrees of pointing
+**COSMOS:** 45,421 objects within 2 degrees of pointing
 
 ![](https://raw.githubusercontent.com/joshgithubbin/Sherlock-DDF/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-Web.png)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-Web_stacked_histogram.png?raw=true)
