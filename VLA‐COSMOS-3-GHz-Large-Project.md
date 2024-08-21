@@ -13,7 +13,7 @@ Catalog date: 21-Mar-2016 Source extractor: BLOBCAT v1.2 (http://blobcat.sourcef
 
 ## Coverage
 
-**FIELD:** 10830 objects within 2 degrees of pointing
+**COSMOS:** 10830 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-VLA-COSMOS.png?raw=true)
 
