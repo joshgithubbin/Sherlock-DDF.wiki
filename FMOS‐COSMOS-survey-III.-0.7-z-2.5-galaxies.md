@@ -32,6 +32,8 @@ The increase in the quality flag from a "3" to a "4" is usually the result of ha
 
 **zCOS:** Redshift measurement from zCOSMOS-deep.
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_FMOS-COSMOS_redshifts.png)
+
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
