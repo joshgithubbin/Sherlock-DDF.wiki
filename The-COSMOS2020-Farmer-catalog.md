@@ -25,6 +25,8 @@ Source detection and multiwavelength photometry are performed for 1.7 million so
 
 **EZzp025, EZzp160, EZzp500, EZzp840, EZzp975:** EAZY  2.5% percentile of photo-z, 16.0% percentile, etc.
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS2020-FARMER_redshifts.png)
+
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
