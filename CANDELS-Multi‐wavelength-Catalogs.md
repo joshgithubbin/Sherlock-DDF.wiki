@@ -29,6 +29,8 @@ A multi-wavelength photometric catalog in the COSMOS field as part of the observ
 
 **zCOSMOS:** COSMOS catalogue photometric redshift. 
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_CANDELS_redshifts.png)
+
 ## Additional Notes
 
 Catalogue consists of three sub-tables merged together.
