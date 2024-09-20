@@ -30,6 +30,10 @@ Between 2013 and 2016 15 MOSFIRE nights were awarded to the ZFIRE program by a c
 
 **zsp:** ZFIRE spectroscopic redshift. A custom made IDL routine was used to fit nebular emission lines on the scaled 1D spectra. This was done by fitting Gaussian profiles to user defined emission lines. The code identifies the location of the emission line in wavelength space and calculates the redshift. In emission line fitting, if there were multiple emission lines detected for the same galaxy in a given band, the line center and velocity width were kept the same. Emission lines with velocity structure were visually identified and were fit with multiple component Gaussian fits. If the line was narrower than the instrumental resolution, the line width was set to match the instrument resolution. The code calculated the emission line fluxes ( f ) by integrating the Gaussian fits to the emission lines. The corresponding error for the line fluxes (σ( f )) were calculated by integrating the error spectrum using the same Gaussian profile. The code further fits a 1σ upper level for the flux values ( flimit). The signal-to-noise ratio (S/N) of the line fluxes was defined as the line flux divided by the corresponding error for the line flux.
 
+<details>
+<summary> Quality flags . . . </summary>
+</details>
+
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
