@@ -34,6 +34,10 @@ Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, A
 
 **ZphHBbest:** The Hierarchical Bayesian (HB) model seeks to combine the pdfs from n different redshift estimates to achieve a more accurate consensus. A HB model combines the galaxy and AGN template pdfs to produce a 'best' template-fitting redshift estimate pdf, which is then combined with the machine learning pdf, for selection of the mode as the best redshift.
 
+<details>
+<summary> Quality flags . . . </summary>
+</details>
+
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_Hatfield-COSMOS_redshifts.png)
 
 ## Catalogue Schema
