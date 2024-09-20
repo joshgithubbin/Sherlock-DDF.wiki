@@ -30,7 +30,15 @@ Flag 3: One emission line having S/N greater than 5.
 Flag 4: One emission line having S/N greater than 5 (usually Hα) and a second line that both confirms the redshift and has S/N greater than 1.5.
 The increase in the quality flag from a "3" to a "4" is usually the result of having a detection of either [N II]λ6585, [O III]λ5008, or Hβ (in addition to the Hα detection).
 
+<details>
+<summary> Quality flags . . . </summary>
+</details>
+
 **zCOS:** Redshift measurement from zCOSMOS-deep.
+
+<details>
+<summary> Quality flags . . . </summary>
+</details>
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_FMOS-COSMOS_redshifts.png)
 
