@@ -38,6 +38,8 @@ Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, A
 <summary> Quality flags . . . </summary>
 </details>
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_Hatfield-XMM_redshifts.png)
+
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
