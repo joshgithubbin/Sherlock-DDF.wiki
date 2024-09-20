@@ -22,6 +22,10 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 
 **z:** Spectroscopic redshift. 
 
+<details>
+<summary> Quality flags . . . </summary>
+</details>
+
 ## Other notes
 
 A larger version of this catalogue should exist...its whereabouts are unknown!
