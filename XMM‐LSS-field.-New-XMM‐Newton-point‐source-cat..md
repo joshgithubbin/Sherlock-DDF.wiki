@@ -19,10 +19,13 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 
 ## Redshifts
 
+
+**zph:** For photometric redshifts the study utilizes the SED-fitting code eazy, incorporating galaxy and obscured AGN templates. A quality parameter (Qz) is calculated for each source to assess photo-z reliability, with 62% of the sources achieving high-quality photo-zs (Qz < 1). The robustness of these photometric redshifts is validated against a sample of 449 spectroscopically confirmed sources, demonstrating a normalized median absolute deviation (NMAD) of 0.040 and an outlier fraction of 8.7%. This validation confirms the reliability of the derived photo-zs, which extend to z ≈ 4 due to the deep NIR coverage.
+
 <details>
-<summary> **zph:** </summary>
-For photometric redshifts the study utilizes the SED-fitting code eazy, incorporating galaxy and obscured AGN templates. A quality parameter (Qz) is calculated for each source to assess photo-z reliability, with 62% of the sources achieving high-quality photo-zs (Qz < 1). The robustness of these photometric redshifts is validated against a sample of 449 spectroscopically confirmed sources, demonstrating a normalized median absolute deviation (NMAD) of 0.040 and an outlier fraction of 8.7%. This validation confirms the reliability of the derived photo-zs, which extend to z ≈ 4 due to the deep NIR coverage.
+<summary> Quality flags . . . </summary>
 </details>
+
 
 **zsp:** In cases where spectroscopic redshifts from different catalogs do not agree with each other, we choose redshifts using the following ordering (ranked by the spectral resolution at r-band and reliability): SDSS, VVDS, VIPERS, UDSz, PRIMUS (reliable), CSI (reliable), 3D-HST, PRIMUS (acceptable), and CSI (acceptable). In addition to these redshift surveys, we include the compilation of ≈ 4000 publicly available but unpublished redshifts in the UDS field. These redshifts were obtained with Subaru FOCAS, AAT 2dF, VLT VIMOS, and AAOmega, and the full redshift catalog is available at http://www.nottingham.ac.uk/~ppzoa/UDS_redshifts_18Oct2010.fits, see http://www.nottingham.ac.uk/astronomy/UDS/data/data.html for an overview of this compilation.
 
