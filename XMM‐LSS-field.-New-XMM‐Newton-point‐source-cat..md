@@ -20,7 +20,7 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 ## Redshifts
 
 <details>
-**<summary>zph:</summary>**
+<summary> **zph:** </summary>
 For photometric redshifts the study utilizes the SED-fitting code eazy, incorporating galaxy and obscured AGN templates. A quality parameter (Qz) is calculated for each source to assess photo-z reliability, with 62% of the sources achieving high-quality photo-zs (Qz < 1). The robustness of these photometric redshifts is validated against a sample of 449 spectroscopically confirmed sources, demonstrating a normalized median absolute deviation (NMAD) of 0.040 and an outlier fraction of 8.7%. This validation confirms the reliability of the derived photo-zs, which extend to z ≈ 4 due to the deep NIR coverage.
 </details>
 
