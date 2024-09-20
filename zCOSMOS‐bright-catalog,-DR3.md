@@ -40,6 +40,10 @@ Class 9: These are a special case involving a single narrow strong isolated emis
 
 Class +10: Adding a 10 to the Class signifies a broad-line AGN.
 
+<details>
+<summary> Quality flags . . . </summary>
+</details>
+
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
