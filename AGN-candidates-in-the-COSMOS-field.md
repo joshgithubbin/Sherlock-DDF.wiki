@@ -15,6 +15,16 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_stacked_histogram.png?raw=true)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_classes.png)
 
+Source type as follows:
+     q1 = Type 1 AGN
+     q2 = Type 2 AGN
+      e = red galaxy
+    q2e = Type 2 AGN and red galaxy hybrid
+  mstar = M-type stars
+      ? = questionable classification
+     q? = blue continua but no obvious emission lines
+     e? = red  continua and no emission or absorption lines
+
 **Published:** March 2008
 
 
