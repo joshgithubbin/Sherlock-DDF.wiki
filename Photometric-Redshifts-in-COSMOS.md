@@ -36,6 +36,12 @@ Spectra for AGN were fitted from Salvato et al 2009 (*Salvato M. et al., 2009, A
 
 <details>
 <summary> Quality flags . . . </summary>
+Quality flag as follows:
+           1 = reliable
+           0 = potentially unreliable (source in colour-magnitude stellar locus,
+                or chi2_star<min(chi2_QSO,chi2_gal)
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_Hatfield-COSMOS_zphHBbest_quality_plot.png)
 </details>
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_Hatfield-COSMOS_redshifts.png)
