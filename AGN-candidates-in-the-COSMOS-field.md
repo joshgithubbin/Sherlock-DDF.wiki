@@ -13,6 +13,7 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-AGN.png?raw=true)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_stacked_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_classes.png)
 
 **Published:** March 2008
 
