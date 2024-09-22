@@ -24,6 +24,9 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 
 <details>
 <summary> Quality flags . . . </summary>
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_XMM-SERVS_zph_quality_plot.png)
+
 </details>
 
 **zsp:** In cases where spectroscopic redshifts from different catalogs do not agree with each other, we choose redshifts using the following ordering (ranked by the spectral resolution at r-band and reliability): SDSS, VVDS, VIPERS, UDSz, PRIMUS (reliable), CSI (reliable), 3D-HST, PRIMUS (acceptable), and CSI (acceptable). In addition to these redshift surveys, we include the compilation of ≈ 4000 publicly available but unpublished redshifts in the UDS field. These redshifts were obtained with Subaru FOCAS, AAT 2dF, VLT VIMOS, and AAOmega, and the full redshift catalog is available at http://www.nottingham.ac.uk/~ppzoa/UDS_redshifts_18Oct2010.fits, see http://www.nottingham.ac.uk/astronomy/UDS/data/data.html for an overview of this compilation.
