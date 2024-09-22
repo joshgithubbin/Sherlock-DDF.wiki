@@ -24,6 +24,8 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 
 <details>
 <summary> Quality flags . . . </summary>
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_z_quality_plot.png)
 </details>
 
 ## Other notes
