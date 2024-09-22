@@ -24,6 +24,7 @@ An X-ray point-source catalogue from the XMM-Large Scale Structure (XMM-LSS) sur
 
 <details>
 <summary> Quality flags . . . </summary>
+For each source, EAZY calculates a parameter Qz (see equation 8 of Brammer et al. 2008) to indicate photometric-redshift quality.
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_XMM-SERVS_zph_quality_plot.png)
 
