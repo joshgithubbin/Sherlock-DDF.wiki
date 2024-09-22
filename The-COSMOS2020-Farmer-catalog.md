@@ -10,6 +10,7 @@ Source detection and multiwavelength photometry are performed for 1.7 million so
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS2020-FARMER.png?raw=true)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS2020-FARMER_stacked_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS2020-FARMER_classes.png)
 
 **Published:** June 2022
 
