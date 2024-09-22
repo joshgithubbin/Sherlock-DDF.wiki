@@ -42,6 +42,9 @@ Class +10: Adding a 10 to the Class signifies a broad-line AGN.
 
 <details>
 <summary> Quality flags . . . </summary>
+
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_zCOSMOS-DR3_z_quality_plot.png)
 </details>
 
 ## Catalogue Schema
