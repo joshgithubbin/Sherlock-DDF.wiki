@@ -33,7 +33,7 @@ Between 2013 and 2016 15 MOSFIRE nights were awarded to the ZFIRE program by a c
 <details>
 <summary> Quality flags . . . </summary>
 
-![](https://github.com/joshgithubbin/Sherlock-DDF/tree/main/Catalogue%20Plotting/Plots/COSMOS#:~:text=last%20month-,COSMOS_ZFIRE%2D1_zsp_quality_plot.png,-Add%20files%20via)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_ZFIRE-1_zsp_quality_plot.png)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_ZFIRE-0_zsp_quality_plot.png)
 </details>
 
