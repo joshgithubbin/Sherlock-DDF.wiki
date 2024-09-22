@@ -11,6 +11,7 @@ We use a mass complete (log(M/{M}⊙ ) ≥slant 9.6) sample of galaxies with acc
 
 ![](https://raw.githubusercontent.com/joshgithubbin/Sherlock-DDF/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-Web.png)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-Web_stacked_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-Web_classes.png)
 
 **Published:** March 2017
 
