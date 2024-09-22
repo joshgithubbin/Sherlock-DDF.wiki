@@ -32,6 +32,14 @@ Between 2013 and 2016 15 MOSFIRE nights were awarded to the ZFIRE program by a c
 
 <details>
 <summary> Quality flags . . . </summary>
+ 
+  1  = These are objects with no line detection with S/N<5. These objects are
+        not included in our final spectroscopic sample.
+   2  = These are objects with one emission line with S/N>5 and
+        a |z_spec_-z_phot_|>0.2.
+   3  = These are objects with more than one emission line identified with
+        S/N>5 or one emission line identified with S/N>5 with
+        a |z_spec_-z_phot_|<0.2.
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_ZFIRE-1_zsp_quality_plot.png)
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/XMM-LSS_ZFIRE-0_zsp_quality_plot.png)
