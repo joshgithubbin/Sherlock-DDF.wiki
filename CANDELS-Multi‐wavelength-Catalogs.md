@@ -25,6 +25,14 @@ A multi-wavelength photometric catalog in the COSMOS field as part of the observ
 
 <details>
 <summary> Quality flags . . . </summary>
+Quality flag as follows:
+    1 = secure (418 occurrences),
+    2 = intermediate (114 occurrences),
+    3 = uncertain (116 occurrences),
+  -99 = no value (38023 occurrences).
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_CANDELS_zspec_x_quality_plot.png)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_CANDELS_zspec_y_quality_plot.png)
 </details>
 
 **zphot:** The best recommended photometric redshift is the median of all methods outlined in the CANDELS catalogue paper, which included minimum chi squared and MCMC along with varying star formation histories. Calibrating spectroscopic redshifts were taken from the zCOSMOS catalogue; however, for training purposes, a larger sample of unpublished spectroscopic redshifts were used from zCOSMOS. The training redshifts were available over the range 0 < z < 1 and hence reported photometric redshifts are most reliable for that redshift range. 
