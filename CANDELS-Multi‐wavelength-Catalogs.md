@@ -17,6 +17,8 @@ A multi-wavelength photometric catalog in the COSMOS field as part of the observ
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_CANDELS_classes.png)
 
+AGN flag; 1=AGN
+
 **Published:** March 2017
 
 
