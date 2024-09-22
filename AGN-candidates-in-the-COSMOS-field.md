@@ -24,6 +24,12 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 
 <details>
 <summary> Quality flags . . . </summary>
+ Note on zconf as follows:
+      1 = redshift is considered unambiguous 
+      2 = only one line fit or the redshift comes strictly from a 
+          well-fit continuum shape over the entire spectral range 
+      ? = signal-to-noise of the object spectrum was too low for 
+          a redshift to be determined
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-AGN_z_quality_plot.png)
 </details>
