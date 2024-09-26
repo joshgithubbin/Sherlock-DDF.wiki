@@ -18,6 +18,11 @@
 
 **Z:** Brief summary of redshift metric
 
+<details>
+<summary>Quality Flags... </summary>
+
+</details>
+
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
