@@ -5,7 +5,7 @@
 
 ## Coverage
 
-**COSMOS:** i objects within j degrees of pointing
+**COSMOS:** 38427 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/ALHAMBRA/COSMOS-ALHAMBRA.png)
 
@@ -20,11 +20,6 @@
 ## Redshifts
 
 **zml:** Brief summary of redshift metric
-
-<details>
-<summary>Quality Flags... </summary>
-
-</details>
 
 ## Catalogue Schema
 <details>
