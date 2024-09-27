@@ -1,5 +1,4 @@
-**Reference paper:** 
-
+**Reference paper:** https://ui.adsabs.harvard.edu/abs/2021MNRAS.500.1003W/abstract
 
 ## Summary
 
