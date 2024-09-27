@@ -39,6 +39,7 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS2020%E2%80%90MIPS%E2%80%90PACS%E2%80%90SPIRE%E2%80%90SCUBA-catalog">COSMOS2020-MICS-PACS-SPIRE-SCUBA Catalog</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Machine-learning-predicted-AGNs-in-HSC%E2%80%90Wide-region">Machine learning predicted AGNs in HSC-Wide region</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Herschel-Multi%E2%80%90tiered-Extragalactic-Survey">The Herschel Multi-Tiered Extragalactic Survey</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Star%E2%80%90galaxy-multi-narrow%E2%80%90band-classification">The PAU survey: star-galaxy classification with multi narrow-band data</a></li>
 		</ul>
 </details></li>
 <li><details>
