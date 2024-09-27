@@ -5,7 +5,7 @@
 
 ## Coverage
 
-**FIELD:** i objects within j degrees of pointing
+**FIELD:** 31707 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/HERSCHEL/COSMOS-HERSCHEL.png)
 
