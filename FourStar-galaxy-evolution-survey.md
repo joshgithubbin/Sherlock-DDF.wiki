@@ -13,7 +13,7 @@
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-ZFOURGE/COSMOS_COSMOS-ZFOURGE_classes.png)
 
-**CDFS:** i objects within j degrees of pointing
+**CDFS:** 30911 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/CDFS-ZFOURGE/ECDFS-CDFS-ZFOURGE.png)
 
