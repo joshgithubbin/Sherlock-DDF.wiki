@@ -6,7 +6,7 @@
 
 ## Coverage
 
-**COSMOS:** i objects within 2 degrees of pointing
+**COSMOS:** 29110 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/S-CANDELS/COSMOS-S-CANDELS.png)
 
