@@ -34,6 +34,7 @@
 	 	<ul>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-70-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 70 μm Observations of the COSMOS Field</a></li>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-160-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 160 μm Observations of the COSMOS Field</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Spitzer%E2%80%90CANDELS-catalog-within-5-deep-fields">Spitzer-CANDELS catalog within 5 deep fields</a></li>
 		</ul>
 </details></li>
 <li><details>
