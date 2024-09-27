@@ -41,6 +41,7 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Machine-learning-predicted-AGNs-in-HSC%E2%80%90Wide-region">Machine learning predicted AGNs in HSC-Wide region</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Herschel-Multi%E2%80%90tiered-Extragalactic-Survey">The Herschel Multi-Tiered Extragalactic Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Star%E2%80%90galaxy-multi-narrow%E2%80%90band-classification">The PAU survey: star-galaxy classification with multi narrow-band data</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-fourth-UltraVISTA-data-release">The fourth UltraVISTA data release</a></li>
 		</ul>
 </details></li>
 <li><details>
