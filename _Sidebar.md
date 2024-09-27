@@ -13,7 +13,7 @@
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/FMOS%E2%80%90COSMOS-survey-III.-0.7-z-2.5-galaxies">FMOS‐COSMOS survey III. 0.7 z 2.5 galaxies</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/AGN-candidates-in-the-COSMOS-field">AGN Candidates in the COSMOS Field</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/CANDELS-Multi%E2%80%90wavelength-Catalogs">CANDELS Multi-wavelength Catalogs</a></li>
-                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-ACS%E2%80%90GC-catalog">The ACS-GC Catalog"</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-ACS%E2%80%90GC-catalog">The ACS-GC Catalog</a></li>
 		</ul>
 </details></li>
 <li><details>
