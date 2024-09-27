@@ -36,6 +36,7 @@
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPITZER-160-%CE%BCm-Observations-of-the-COSMOS-Field">SPITZER 160 μm Observations of the COSMOS Field</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Spitzer%E2%80%90CANDELS-catalog-within-5-deep-fields">Spitzer-CANDELS catalog within 5 deep fields</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS2020%E2%80%90MIPS%E2%80%90PACS%E2%80%90SPIRE%E2%80%90SCUBA-catalog">COSMOS2020-MICS-PACS-SPIRE-SCUBA Catalog</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Machine-learning-predicted-AGNs-in-HSC%E2%80%90Wide-region">Machine learning predicted AGNs in HSC-Wide region</a></li>
 		</ul>
 </details></li>
 <li><details>
