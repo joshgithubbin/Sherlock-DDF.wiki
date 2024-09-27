@@ -33,7 +33,7 @@
 
 ![cosmos](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-ZFOURGE/COSMOS_COSMOS-ZFOURGE_redshifts.png?raw=true)
 
-![cdfs](https://github.com/joshgithubbin/Sherlock-DDF/tree/main/Catalogue%20Plotting/Plots/ECDFS/CDFS-ZFOURGE#:~:text=2%20days%20ago-,ECDFS_CDFS%2DZFOURGE_redshifts.png,-Add%20files%20via)
+![cdfs](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/CDFS-ZFOURGE/ECDFS_CDFS-ZFOURGE_redshifts.png)
 
 ## Catalogue Schema
 <details>
