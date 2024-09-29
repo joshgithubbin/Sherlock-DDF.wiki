@@ -12,7 +12,7 @@ We present a catalog covering 1.62 deg2 of the COSMOS/UltraVISTA field with poin
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-K/COSMOS_COSMOS-K_stacked_histogram.png)
 
-**Published:** Month YYYY
+**Published:** July 2016
 
 
 
