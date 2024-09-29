@@ -5,9 +5,13 @@
 
 ## Coverage
 
-**FIELD:** 31707 objects within 2 degrees of pointing
+**COSMOS:** 31707 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/HERSCHEL/COSMOS-HERSCHEL.png)
+
+**ECDFS:** 64484 objects within 2 degrees of pointing
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/HERSCHEL/ECDFS-HERSCHEL.png)
 
 **Published:** Month YYYY
 
