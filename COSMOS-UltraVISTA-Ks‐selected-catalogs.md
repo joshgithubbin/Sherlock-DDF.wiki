@@ -18,16 +18,14 @@ We present a catalog covering 1.62 deg2 of the COSMOS/UltraVISTA field with poin
 
 ## Redshifts
 
-**zsp:** Brief summary of redshift metric
-
-<details>
-<summary>Quality Flags... </summary>
-
-</details>
+**zsp:** zCOSMOS spectroscopic redshift.
 
 **zCOSMOS:** ID of the spectroscopic redshift in the zCOSMOS catalog.
 
-**zp:** Photometric redshifts (zphot) for all galaxies computed with the EAZY code where likelihood is maximized after applying the prior.
+**zp:** Photometric redshifts (zphot) for all galaxies computed with the EAZY code where likelihood is maximized after applying the prior. Photometric redshifts (zphot) are calculated for all galaxies using the EAZY software (Brammer et al. 2008). EAZY determines the zphot for galaxies by fitting their spectral energy distributions (SEDs) to linear combinations of seven templates, six of which are derived from the PEGASE models (Fioc & Rocca-Volmerange 1999), as well as an additional red template from the models of Maraston (2005). A detailed description of EAZY’s fitting process can be found in Brammer et al. (2008). EAZY also accounts for potential mismatches between the data and the templates via the “template error function” (see Brammer et al. 2008). The template error function weights photometric points in the template fitting based on their implied rest-frame wavelength. In particular, when using the default template error function, measurements corresponding to the rest-frame NIR are down-weighted compared to the rest-frame optical given the current uncertainties in models at these wavelengths (e.g., Maraston 2005; Kriek et al. 2010). Photometric redshifts were determined with EAZY primarily using the default set of parameters, although several optimizations were added after examination of the initial output. For the first run we used the seven default templates, the v1.0 template error function, the Ks,tot magnitude prior, and allowed photometric redshift solutions in the range 0 <z< 6.
+Comparison of the resulting zphoto with the zspec’s from zCOSMOS was good, although there were some significant outliers (∼5%). Some experimentation showed that catastrophic outliers could largely be eliminated by running EAZY with a 5% systematic error included for all photometric bands. The 5% systematic helps reduce catastrophic outliers because the optical medium bands have narrow bandpasses and therefore problems in the photometry in consecutive bands can create very sharp features in the SED. After eye-examination of the best-fit models for a subsample of the galaxies it became apparent that there were two populations of galaxies that were not well-described with the default template set. The first of these were galaxies at z > 1 with post-starburst-like SEDs. These galaxies tend to have strong Balmer breaks, but also a continuum that is very blue redward of the Balmer break, and it is not possible to reproduce such an SED with the default EAZY template set. We added a onegigayear-old single-burst Bruzual & Charlot (2003) model to the template set and this significantly improved the fits for these galaxies. The need for a similar template in EAZY was also reported by Onodera et al. (2012). The second set of galaxies with problematic fits was a population of UV-bright galaxies at 1.5 <z< 3.5 with UV continua that were blue, but still redder than could be produced with the default templates. Given that the catalog is Ks-selected, these are likely to be the most massive part of the Lyman break galaxy (LBG) population, and they may have slightly more dust extinction than lower-mass LBGs. We added a slightly dustreddened young population to the template set and this improved the fit to this population.
+In general, the photometric redshifts compare well to the spectroscopic redshifts, although we note that this comparison is primarily from galaxies at zspec < 1.5. Galaxies that are >3σ outliers from the one-to-one relation based on their redshift errors from EAZY are considered as catastrophic outliers. The fraction of these galaxies is low (1.56%), and the rms dispersion around the one-to-one relation for the remainder of the sample is 0.013 in δz/(1 + z).
+
 
 **zpk:** Photometric redshifts (zphot) for all galaxies computed with the EAZY code peak of the P(z) distribution.
 
