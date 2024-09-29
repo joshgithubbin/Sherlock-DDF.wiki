@@ -10,6 +10,11 @@
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/S-CANDELS/COSMOS-S-CANDELS.png)
 
+**ECDFS:** 42511 objects within 2 degrees of pointing
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/S-CANDELS/ECDFS-S-CANDELS.png)
+
+
 **Published:** Month YYYY
 
 
