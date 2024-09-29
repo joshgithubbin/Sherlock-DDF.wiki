@@ -30,7 +30,8 @@ The Advanced Camera for Surveys General Catalog (ACS-GC), a photometric and morp
 
 ## Redshifts
 
-**zsp:** Spectroscopic redshift.
+**zsp:** Spectroscopic redshifts of which 4,244 are high-quality redshifts (zq ≥ 3) from the DEEP2 galaxy redshift survey data release 3 (DR3;Davis et al. 2007). DEEP2 targets were selected for spectroscopy from the CFHT 12K BRI imaging described in Davis et al. (2007). Eligible DEEP2 targets have 18.5 ≤ R ≤ 24.1 and surface brightness µR = R + 2.5 log A < 26.5, where A is the area of the aperture (in sq. arcseconds) used to measure the CFHT 12K R-band magnitude. The DEEP2 catalog provides a quality metric (zq) ranging from 1 for the lowest quality to 4 for the highest quality redshifts. Two significant features must match the spectral templates for a secure redshift (quality zq ≥ 3); Note that a resolved [O II]λ3727 doublet is counted as two features. The median redshift for the sample is 0.74. Galaxies at z > 1.4 generally lack strong features in the DEEP2 spectral window; these objects comprise the bulk of the DEEP2 redshift failures. Ongoing spectroscopic efforts in the field as part of the DEEP3 Galaxy Redshift Survey (Cooper et al. (2011b); Cooper et al. (2011a)) will significantly increase the completeness within the HST/ACS footprint.
+
 
 <details>
 <summary>Quality Flags... </summary>
