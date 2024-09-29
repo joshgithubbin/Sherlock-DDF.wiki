@@ -13,10 +13,13 @@
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/HERSCHEL/ECDFS-HERSCHEL.png)
 
-**ECDFS:** 16150 objects within 2 degrees of pointing
+**ELAIS S1:** 16150 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ELAIS%20S1/HERSCHEL/ELAIS%20S1-HERSCHEL.png)
 
+**XMM-LS:** 53193 objects within 2 degrees of pointing
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/HERSCHEL/XMM-LSS-HERSCHEL.png)
 
 
 **Published:** Month YYYY
