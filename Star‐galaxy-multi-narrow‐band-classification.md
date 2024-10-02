@@ -24,6 +24,7 @@ No redshifts in catalog.
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
+
 | Bytes      | Format   | Units    | Label        | Explanations                                                    |
 |------------|----------|----------|--------------|----------------------------------------------------------------|
 | 1- 11      | I11      | ---      | ID           | ALHAMBRA's unique object identifier                           |
