@@ -23,6 +23,40 @@ No redshifts in catalog.
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes       | Format   | Units      | Label       | Explanations                                              |
+|-------------|----------|------------|-------------|----------------------------------------------------------|
+| 1-  7      | I7       | ---        | ID          | COSMOS2020 ID (negative numbers for radio sources) (ID) |
+| 9- 23      | F15.11   | deg        | RAdeg       | Right Ascension (J2000) from COSMOS2020 (or radio positions) (RA) |
+| 25- 39     | F15.11   | deg        | DEdeg       | Declination (J2000) from COSMOS2020 (or radio positions) (Dec) |
+| 41- 49     | F9.6     | mJy        | F24         | 24μm flux density (median) (F_24)                       |
+| 51- 58     | F8.6     | mJy/beam   | Sigconf24    | Fitted Background of 24μm map (median) (Sig_conf_24)   |
+| 60- 67     | F8.6     | mJy        | s_F24       | Maximum of sigma+ and sigma- for 24μm flux density (FErr_24_1sig) |
+| 69- 76     | F8.6     | mJy/beam   | e_F24       | Total error for 24μm flux density (Sig_tot_24)          |
+| 78- 87     | F10.6    | mJy        | F100        | ?=- 100μm flux density (median) (F_100)                 |
+| 89- 98     | F10.6    | mJy        | F160        | ?=- 160μm flux density (median) (F_160)                 |
+| 100-108    | F9.6     | mJy/beam   | Sigconf100  | ?=- Fitted Background of 100μm map (median) (Sig_conf_100) |
+| 110-118    | F9.6     | mJy/beam   | Sigconf160  | ?=- Fitted Background of 160μm map (median) (Sig_conf_160) |
+| 120-127    | F8.6     | mJy        | s_F100      | ?=- Maximum of sigma+ and sigma- for 100μm flux density (FErr_100_1sig) |
+| 129-137    | F9.6     | mJy/beam   | e_F100      | ?=- Total error for 100μm flux density (Sig_tot_100)    |
+| 139-147    | F9.6     | mJy        | s_F160      | ?=- Maximum of sigma+ and sigma- for 160μm flux density (FErr_160_1sig) |
+| 149-157    | F9.6     | mJy/beam   | e_F160      | ?=- Total error for 160μm flux density (Sig_tot_160)    |
+| 159-169    | F11.6    | mJy        | F250        | ?=- 250μm flux density (median) (F_250)                 |
+| 171-180    | F10.6    | mJy        | F350        | ?=- 350μm flux density (median) (F_350)                 |
+| 182-191    | F10.6    | mJy        | F500        | ?=- 500μm flux density (median) (F_500)                 |
+| 193-200    | F8.5     | mJy/beam   | Sigconf250  | ?=- Fitted Background of 250μm map (median) (Sig_conf_250) |
+| 202-209    | F8.5     | mJy/beam   | Sigconf350  | ?=- Fitted Background of 350μm map (median) (Sig_conf_350) |
+| 211-219    | F9.6     | mJy/beam   | Sigconf500  | ?=- Fitted Background of 500μm map (median) (Sig_conf_500) |
+| 221-229    | F9.6     | mJy        | s_F250      | ?=- Maximum of sigma+ and sigma- for 250μm flux density (FErr_250_1sig) |
+| 231-239    | F9.6     | mJy/beam   | e_F250      | ?=- Total error for 250μm flux density (Sig_tot_250)    |
+| 241-249    | F9.6     | mJy        | s_F350      | ?=- Maximum of sigma+ and sigma- for 350μm flux density (FErr_350_1sig) |
+| 251-259    | F9.6     | mJy/beam   | e_F350      | ?=- Total error for 350μm flux density (Sig_tot_350)    |
+| 261-269    | F9.6     | mJy        | s_F500      | ?=- Maximum of sigma+ and sigma- for 500μm flux density (Err_500_1sig) |
+| 271-279    | F9.6     | mJy/beam   | e_F500      | ?=- Total error for 500μm flux density (Sig_tot_500)    |
+| 281-289    | F9.6     | mJy        | F850        | ?=- 850μm flux density (median) (F_850)                 |
+| 291-301    | F11.6    | mJy/beam   | Sigconf850  | ?=- Fitted Background of 850μm map (median) (Sig_conf_850) |
+| 303-310    | F8.6     | mJy        | s_F850      | ?=- Maximum of sigma+ and sigma- for 850μm flux density (FErr_850_1sig) |
+| 312-322    | F11.6    | mJy/beam   | e_F850      | ?=- Total error for 850μm flux density (Sig_tot_850)    |
+
 </details>
 
 ****
