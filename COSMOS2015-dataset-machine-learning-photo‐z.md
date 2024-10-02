@@ -30,6 +30,20 @@ The catalogue contains information for 214398 galaxies selected from the COSMOS2
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes       | Format   | Units   | Label        | Explanations                                               |
+|-------------|----------|---------|--------------|-----------------------------------------------------------|
+| 1- 18      | F18.14   | deg     | RAdeg        | [149.41/150.79] Right ascension (J2000)                  |
+| 20- 37     | F18.16   | deg     | DEdeg        | [1.61/2.82] Declination (J2000)                           |
+| 39- 44     | I6       | ---     | Seq          | Object ID in the original COSMOS2015 catalog, Laigle et al., 2016, Cat. J/ApJS/224/24) |
+| 46- 50     | A5       | ---     | dataset      | [Run Test Train] A flag indicating whether the object was included in the train, test or run samples during MLPQNA training |
+| 52- 71     | F20.18   | ---     | zphMl        | [0.02/1.47] Photometric redshift obtained with MLPQNA (photoZ_ML) |
+| 73- 95     | E23.17   | ---     | zphMlCoeff   | ?=-99.99 In-cell outlier coefficient for ML photo-z (photoZ_ML_outlCoeff) (1) |
+| 97-116     | F20.18   | ---     | zphSED       | [0.0/4.72] SED fitting photometric redshift derived from the COSMOS2015 (photoZ_SED) |
+| 118-140    | E23.17   | ---     | zphSEDCoeff  | ?=-99.99 In-cell outlier coefficient for SED fitting photo-z (photoZ_SED_outlCoeff) (1) |
+| 142-164    | E23.17   | ---     | resML-SED    | [-1.11/0.75] Residuals between ML and SED fitting photo-z calculated as resid=(z_SED-z_ML)/(1+z_SED) (residML_SED) |
+| 166-188    | E23.17   | ---     | zspCoeff     | ?=-99.99 In-cell outlier coefficient for spec-z (specZ_outlCoeff) (1) |
+| 190-194    | F5.1     | ---     | tMO          | Occupation of the SOM cell, to which this object belongs, by the train dataset (trainMapOccupation) |
+
 </details>
 
 ****
