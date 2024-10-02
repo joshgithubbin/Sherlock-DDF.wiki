@@ -25,6 +25,18 @@ No redshifts in catalog.
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes      | Format   | Units    | Label      | Explanations                                                  |
+|------------|----------|----------|------------|--------------------------------------------------------------|
+| 1- 17      | I17      | ---      | ID         | objid in HSC-SSP PDR2 (1)                                   |
+| 19- 27     | F9.5     | deg      | RAdeg      | [149/152] Right ascension HSC-SSP PDR2 (J2000) (1)         |
+| 29- 35     | F7.5     | deg      | DEdeg      | [1/4] declination in HSC-SSP PDR2 (J2000) (1)               |
+| 37- 37     | I1       | ---      | XAGN       | [0/1] 1: X-ray selected AGNs predicted by ML                |
+| 39- 39     | I1       | ---      | IRAGN      | [0/1] 1: Infrared selected AGNs predicted by ML             |
+| 41- 41     | I1       | ---      | RAGN       | [0/1] 1: Radio selected AGNs predicted by ML                |
+| 43- 49     | F7.5     | ---      | XAGNp      | [0.009/0.97] Probability of X-ray selected AGNs             |
+| 51- 57     | F7.5     | ---      | IRAGNp     | [0.01/0.97] Probability of Infrared selected AGNs            |
+| 59- 65     | F7.5     | ---      | RAGNp      | [0.01/0.91] Probability of Radio selected AGNs               |
+
 </details>
 
 ****
