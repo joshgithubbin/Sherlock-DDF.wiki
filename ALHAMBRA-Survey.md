@@ -26,6 +26,29 @@ The Advance Large Homogeneous Area Medium-Band Redshift Astronomical (ALHAMBRA) 
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes       | Format   | Units   | Label       | Explanations                                              |
+|-------------|----------|---------|-------------|----------------------------------------------------------|
+| 1-  9      | A9       | ---     | HField      | ALHAMBRA sub-field designation fNNpNNcNN, f for field, p for pointing, c for chip |
+| 11- 13     | I3       | ---     | PID         | Identification number of the pair within the field       |
+| 15- 25     | I11      | ---     | ID1         | ALHAMBRA ID of principal galaxy                          |
+| 27- 37     | I11      | ---     | ID2         | ALHAMBRA ID of companion galaxy                           |
+| 39- 46     | F8.4     | deg     | RA1deg      | Right ascension of principal galaxy (J2000)              |
+| 48- 54     | F7.4     | deg     | DE1deg      | Declination of principal galaxy (J2000)                  |
+| 56- 63     | F8.4     | deg     | RA2deg      | Right ascension of companion galaxy (J2000)              |
+| 65- 71     | F7.4     | deg     | DE2deg      | Declination of companion galaxy (J2000)                  |
+| 73- 78     | F6.3     | arcsec  | theta       | Separation                                               |
+| 80- 84     | F5.3     | ---     | z1          | Best photometric redshift of principal galaxy            |
+| 86- 90     | F5.3     | ---     | z2          | Best photometric redshift of companion galaxy            |
+| 92- 97     | F6.4     | ---     | PPF         | Integrated pair probability function                      |
+| 99-104     | F6.4     | ---     | PPFw        | Integrated PPF corrected by selection effects            |
+| 106-110    | F5.2     | mag     | Imag1       | F814W magnitude of principal galaxy                       |
+| 112-116    | F5.2     | mag     | Imag2       | F814W magnitude of companion galaxy                       |
+| 118-122    | F5.3     | ---     | wosr1       | Odds weight of principal galaxy                           |
+| 124-128    | F5.3     | ---     | wosr2       | Odds weight of companion galaxy                           |
+| 130-134    | F5.3     | ---     | warea       | Average area weight of the pair                          |
+| 136-141    | F6.2     | mag     | BMAG1       | Absolute B magnitude of principal galaxy at z1           |
+| 143-148    | F6.2     | mag     | BMAG2       | Absolute B magnitude of companion galaxy at z2           |
+
 </details>
 
 ****
