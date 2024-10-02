@@ -24,6 +24,15 @@ No redshifts in catalog.
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
+| Bytes      | Format   | Units    | Label        | Explanations                                                    |
+|------------|----------|----------|--------------|----------------------------------------------------------------|
+| 1- 11      | I11      | ---      | ID           | ALHAMBRA's unique object identifier                           |
+| 13- 20     | F8.4     | deg      | RAdeg        | Right ascension (J2000)                                      |
+| 22- 28     | F7.4     | deg      | DEdeg        | Declination (J2000)                                          |
+| 30- 33     | F4.2     | ---      | Starflag     | ALHAMBRA's Statistical STAR/GALAXY Discriminator (0:Pure-Galaxy, 0.5:Unknown, 1:Pure-Star) |
+| 35- 52     | F18.15   | mag      | F814Wmag     | Isophotal magnitude (AB)                                     |
+| 54- 75     | F22.18   | mag      | e_F814Wmag   | [] Error on F814Wmag                                         |
+| 77- 98     | E22.19   | ---      | cnn          | CNN star/galaxy discriminator probability (0:Pure-Galaxy,1:Pure-Star) (1) |
 
 </details>
 
