@@ -35,6 +35,34 @@ The WISE survey observed the whole sky in four mid-infrared bands (Wright et al.
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes       | Format   | Units       | Label      | Explanations                                               |
+|-------------|----------|-------------|------------|-----------------------------------------------------------|
+| 1-   5     | I5       | ---         | IDcl       | [1/21661] Internal cluster identifier                     |
+| 7-  25      | A19      | ---         | Name       | Cluster name (WH JHHMMSS.s+DDMMSS)                        |
+| 27- 35      | F9.5     | deg         | RAdeg      | Right ascension (J2000) of the BCG (1)                    |
+| 37- 44      | F8.5     | deg         | DEdeg      | Declination (J2000) of the BCG (1)                        |
+| 46- 51      | F6.4     | ---         | z          | Redshift of the cluster                                    |
+| 53- 58      | F6.3     | mag         | imag       | i-band magnitude of the BCG (AB system) (1)              |
+| 60- 65      | F6.3     | mag         | W1mag      | W1-band magnitude of the BCG (AB system) (1)             |
+| 67- 71      | F5.2     | ---         | S/N        | Signal to noise ratio                                      |
+| 73- 77      | F5.3     | Mpc         | r500       | Cluster radius                                            |
+| 79- 84      | F6.2     | ---         | lambda500  | Cluster richness                                          |
+| 86- 90      | F5.2     | 10+14Msun   | M500       | Derived cluster mass                                      |
+| 92- 94      | I3       | ---         | Ngal       | Number of member galaxy candidates within r_500_          |
+| 96- 103     | A8       | ---         | Ref        | Reference for previously known clusters (2)               |
+
+Note (1): Properties of the brightest cluster galaxy
+Note (2): Reference as follows:
+  WH11     = Wen & Han 2011ApJ...734...68W, Cat. J/ApJ/734/68
+  WHL      = Wen et al. 2012ApJS..199...34W, Cat. J/ApJS/199/34;
+             Wen & Han 2015ApJ...807..178W, Cat. J/ApJ/807/178)
+  CAMIRA14 = Oguri 2014MNRAS.444..147O, Cat. J/MNRAS/444/147
+  CAMIRA18 = Oguri et al. 2018PASJ...70S..20O, Cat. J/PASJ/70/S20
+  WH18     = Wen & Han 2018MNRAS.481.4158W, Cat. J/MNRAS/481/4158
+  XXL      = Adami et al. 2018A&A...620A...5A
+  ACT      = Hilton et al. 2018ApJS..235...20H
+  MaDCoWS  = Gonzalez et al. 2019ApJS..240...33G, Cat. J/ApJS/240/33
+
 </details>
 
 ****
