@@ -79,8 +79,7 @@ The FourStar instrument has 6 custom-made near_IR filters: J1, 1.0540 um, medium
 | 343 - 364| E22.19 | 0.3631uJy    | Fi          | [-13.4/7044] Aperture flux in CFHT i-band, corrected to total (f_I) (1)                                             |
 | 366 - 385| F20.18 | 0.3631uJy    | e_Fi        | [0.009/5.5] Fi uncertainty (e_I)                                                                                        |
 | 387 - 389| F3.1   | ---          | w_Fi        | [1] Weight corresponding to Fi, median normalized (w_I)                                                                |
-| 391 - 413| E23.20 | 0.3631uJy    | IA427       | [-134.1/7821] Aperture flux in Subaru/Suprime-Cam IA427 band, corrected to total corrected to total (f_IA427) (1)
-|
+| 391 - 413| E23.20 | 0.3631uJy    | IA427       | [-134.1/7821] Aperture flux in Subaru/Suprime-Cam IA427 band, corrected to total corrected to total (f_IA427) (1) |
 | 415 - 435| F21.18 | 0.3631uJy    | e_IA427     | [0.02/13] IA427 uncertainty (e_IA427)                                                                                |
 | 437 - 439| F3.1   | ---          | w_IA427     | [1] Weight corresponding to FI, median normalized (w_IA427)                                                          |
 | 441 - 462| E22.20 | 0.3631uJy    | IA484       | [-134/4489] Aperture flux in Subaru/Suprime-Cam IA484 band, corrected to total (f_IA484) (1)                      |
