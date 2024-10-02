@@ -37,6 +37,33 @@ No redshifts in catalog.
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes      | Format   | Units    | Label      | Explanations                                                  |
+|------------|----------|----------|------------|--------------------------------------------------------------|
+| 1- 22      | A22      | ---      | Field      | Field designation                                            |
+| 24- 40     | A17      | ---      | ---        | [2HERMES S250 SF D]                                        |
+| 42- 57     | A16      | ---      | 2HERMES    | HerMES ID, JHHMMSS.s+DDMMSS (G1)                           |
+| 61- 69     | F9.5     | deg      | RAdeg      | Right Ascension (J2000)                                    |
+| 71- 79     | F9.5     | deg      | DEdeg      | Declination (J2000)                                        |
+| 81- 96     | E16.11   | mJy      | F250       | Herschel/SPIRE flux density at 250um                       |
+| 98-113     | E16.11   | mJy      | e_F250     | Instrumental error in flux 250um density                   |
+| 115-130    | E16.11   | mJy      | F350       | Herschel/SPIRE flux density at 350um                       |
+| 132-147    | E16.11   | mJy      | e_F350     | Instrumental error in flux 350um density                   |
+| 149-164    | E16.11   | mJy      | F500       | Herschel/SPIRE flux density at 500um                       |
+| 166-181    | E16.11   | mJy      | e_F500     | Instrumental error in flux 500um density                   |
+| 183-198    | E16.11   | mJy      | E_F250     | Total error (instrumental + confusion) in 250um flux density |
+| 200-215    | E16.11   | ---      | chi250     | Local reduced χ² statistic of 250um photometry fit in 11x11 pixel window |
+| 217-232    | E16.11   | mJy      | E_F350     | Total error (instrumental + confusion) in 350um flux density |
+| 234-249    | E16.11   | ---      | chi350     | Local reduced χ² statistic of 350um photometry fit in 11x11 pixel window |
+| 251-266    | E16.11   | mJy      | E_F500     | Total error (instrumental + confusion) in 500um flux density |
+| 268-283    | E16.11   | ---      | chi500     | Local reduced χ² statistic of 500um photometry fit in 11x11 pixel window |
+| 285-290    | I6       | ---      | gID        | ID of the segment where the source is                       |
+| 292-295    | I4       | ---      | Ng         | Number of sources in the segment gid                        |
+| 297-304    | F8.5     | mJy      | bg250      | Background subtracted from 250um map (G2)                  |
+| 306-313    | F8.5     | mJy      | bg350      | Background subtracted from 350um map (G2)                  |
+| 315-322    | F8.5     | mJy      | bg500      | Background subtracted from 550um map (G2)                  |
+| 324-330    | A7       | ---      | Com        | Comment                                                    |
+
+
 </details>
 
 ****
