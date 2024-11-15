@@ -16,6 +16,11 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-ACS%E2%80%90GC-catalog">The ACS-GC Catalog</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS-UltraVISTA-Ks%E2%80%90selected-catalogs">COSMOS/UltraVISTA Ks-selected catalogs</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/FourStar-galaxy-evolution-survey">ZFOURGE</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/DEIMOS-10K-spectroscopic-survey-in-COSMOS-field">DEIMOS</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPLASH%E2%80%90SXDF-multi%E2%80%90wavelength-photometric-catalog">SPLASH-SXDF</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Revised-SWIRE-photometric-redshifts">SWIRE-REVISED</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VIMOS-Public-Extragalactic-Survey-(VIPERS)-DR1">VIMOS</a></li>
+                
 		</ul>
 </details></li>
 <li><details>
@@ -43,6 +48,8 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Herschel-Multi%E2%80%90tiered-Extragalactic-Survey">The Herschel Multi-Tiered Extragalactic Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Star%E2%80%90galaxy-multi-narrow%E2%80%90band-classification">The PAU survey: star-galaxy classification with multi narrow-band data</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-fourth-UltraVISTA-data-release">The fourth UltraVISTA data release</a></li>
+                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-VIRMOS-deep-imaging-survey.">VIRMOS</a></li>
+                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/CFHQSIR-survey">CFHQSIR</a></li>
 		</ul>
 </details></li>
 <li><details>
