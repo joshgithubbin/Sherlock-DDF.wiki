@@ -44,6 +44,7 @@ We present the first Public Data Release (PDR-1) of the VIMOS Public Extragalact
 
   * "2" added in front of the number (i.e., adding 20 when q<10, or 200 for an AGN), indicates a serendipitous (also called secondary) object appearing by chance within the slit of the main target.
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/VIMOS/XMM-LSS_VIMOS_zsp_quality_plot.png?raw=true)
 
 </details>
 
