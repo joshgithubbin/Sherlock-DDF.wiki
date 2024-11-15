@@ -19,8 +19,7 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/DEIMOS-10K-spectroscopic-survey-in-COSMOS-field">DEIMOS</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPLASH%E2%80%90SXDF-multi%E2%80%90wavelength-photometric-catalog">SPLASH-SXDF</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Revised-SWIRE-photometric-redshifts">SWIRE-REVISED</a></li>
-                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VIMOS-Public-Extragalactic-Survey-(VIPERS)-DR1">VIMOS</a></li>
-                
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VIMOS-Public-Extragalactic-Survey-(VIPERS)-DR1">VIMOS</a></li>               
 		</ul>
 </details></li>
 <li><details>
