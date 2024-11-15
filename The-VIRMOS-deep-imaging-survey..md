@@ -18,7 +18,7 @@ In this paper we describe in detail the reduction, preparation and reliability o
 
 ## Redshifts
 
-**No redshifts in catalogue. 
+**No redshifts in catalogue. **
 
 ## Catalogue Schema
 <details>
