@@ -11,6 +11,16 @@ We have also found that incorporating the dust torus emission into the quasi-ste
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/SWIRE-REVISED/ECDFS-SWIRE-REVISED.png?raw=true)
 
+
+**ELAIS-S1::** 145587 objects within 2 degrees of pointing
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ELAIS%20S1/SWIRE-REVISED/ELAIS%20S1-SWIRE-REVISED.png?raw=true)
+
+
+**XMM-LSS:** 311643 objects within 2 degrees of pointing]
+
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/SWIRE-REVISED/XMM-LSS-SWIRE-REVISED.png?raw=true)
+
 **Published:** January 2013
 
 
@@ -55,11 +65,11 @@ Lockman region:
 XMM, CDFS regions:
   - 5 = NED, http://nedwww.ipac.caltech.edu/
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/SWIRE-REVISED/ECDFS_SWIRE-REVISED_stacked_histogram.png?raw=true)
 
-<details>
-<summary>Quality Flags... </summary>
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ELAIS%20S1/SWIRE-REVISED/ELAIS%20S1_SWIRE-REVISED_stacked_histogram.png?raw=true)
 
-</details>
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/XMM-LSS/SWIRE-REVISED/XMM-LSS_SWIRE-REVISED_stacked_histogram.png?raw=true)
 
 ## Catalogue Schema
 <details>
