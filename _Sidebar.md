@@ -19,7 +19,9 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/DEIMOS-10K-spectroscopic-survey-in-COSMOS-field">DEIMOS</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/SPLASH%E2%80%90SXDF-multi%E2%80%90wavelength-photometric-catalog">SPLASH-SXDF</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Revised-SWIRE-photometric-redshifts">SWIRE-REVISED</a></li>
-                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VIMOS-Public-Extragalactic-Survey-(VIPERS)-DR1">VIMOS</a></li>               
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VIMOS-Public-Extragalactic-Survey-(VIPERS)-DR1">VIMOS</a></li> 
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-COSMOS-Active-Galactic-Nucleus-Spectroscopic-Survey.-I.-XMM%E2%80%90Newton-Counterparts">COSMOS Active Galactic Nucleus Spectroscopic Survey</a></li>
+                <li><a href=https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90SERVS-survey-X%E2%80%90ray-sources-for-W%E2%80%90CDF%E2%80%90S-&-ELAIS%E2%80%90S1">XMM‐SERVS survey X‐ray sources for W‐CDF‐S & ELAIS‐S1</a></li>              
 		</ul>
 </details></li>
 <li><details>
@@ -34,6 +36,7 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshifts-for-galaxies-in-the-HSC%E2%80%90SSP-and-unWISE">Redshifts for galaxies in the HSC-SSP and unWISE</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS2015-dataset-machine-learning-photo%E2%80%90z">COSMOS2015 dataset machine learning photo-z</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/ALHAMBRA-Survey">The ALHAMBRA Survey</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS-Density-Survey">COSMOS Density Survey</a></li>
 		</ul>
 </details></li>
 <li><details>
@@ -62,6 +65,7 @@
 	<summary>Radio Source Catalogues</summary>
 	 	<ul>
 		<li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA%E2%80%90COSMOS-3-GHz-Large-Project">VLA‐COSMOS 3 GHz Large Project</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/MIGHTEE:-total-intensity-radio-continuum-imaging-and-the-COSMOS-XMM%E2%80%90LSS-Early-Science-fields">MIGHTEE</a></li>
 		</ul>
 </details></li>
 <li><details>
