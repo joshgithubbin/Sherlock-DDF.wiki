@@ -52,6 +52,23 @@ Quality index, defined as follows:
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units    | Label   | Explanations |
+|---------|--------|----------|---------|--------------|
+| 1-  3   | I3     | ---      | XID     | CDFS Unique Detection identification number (1) |
+| 5-  6   | I2     | h        | RAh     | Hour of Right Ascension (J2000) (2) |
+| 8-  9   | I2     | min      | RAm     | Minute of Right Ascension (J2000) (2) |
+| 11- 15  | F5.2   | s        | RAs     | Second of Right Ascension (J2000) (2) |
+| 17      | A1     | ---      | DE-     | Sign of the Declination (J2000) (2) |
+| 18- 19  | I2     | deg      | DEd     | Degree of Declination (J2000) (2) |
+| 21- 22  | I2     | arcmin   | DEm     | Arcminute of Declination (J2000) (2) |
+| 24- 27  | F4.1   | arcsec   | DEs     | Arcsecond of Declination (J2000) (2) |
+| 29- 31  | F3.1   | arcsec   | Sep     | Offset from the X-ray position |
+| 33- 36  | F4.2   | ---      | z       | Redshift |
+| 38- 42  | F5.2   | ---      | zmin    | Lower limit to z at 95% confidence level (3) |
+| 44- 48  | F5.2   | ---      | zmax    | ? Upper limit to z at 95% confidence level (3) |
+| 50- 55  | A6     | ---      | Type    | X-ray classification |
+| 57- 59  | F3.1   | ---      | q_z     | [0,3] Quality index (4) |
+
 </details>
 
 ****
