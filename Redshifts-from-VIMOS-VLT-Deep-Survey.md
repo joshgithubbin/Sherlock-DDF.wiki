@@ -20,7 +20,7 @@ The data presented in this paper has been obtained with the European Southern Ob
 
 ## Redshifts
 
-**z:** Brief summary of redshift metric
+**z:** Spectroscopic redshift.
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/ECDFS/VIMOS-VLT/ECDFS_VIMOS-VLT_stacked_histogram.png?raw=true)
 
