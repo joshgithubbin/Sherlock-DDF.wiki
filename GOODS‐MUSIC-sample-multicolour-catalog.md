@@ -49,6 +49,23 @@ Quality of spectroscopic redshift as follows:
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units  | Label     | Explanations |
+|---------|--------|--------|-----------|--------------|
+| 1- 5    | I5     | ---    | Seq       | Identification number |
+| 7- 15   | F9.6   | deg    | RAdeg     | Right ascension, in decimal degrees (J2000) |
+| 17- 26  | F10.6  | deg    | DEdeg     | Declination, in decimal degrees (J2000) |
+| 28- 33  | F6.3   | ---    | zspec     | ?=-1.0 Spectroscopic Redshift |
+| 35- 43  | A9     | ---    | SpClass   | Spectroscopic class (1) |
+| 45- 54  | A10    | ---    | r_SpClass | Spectroscopic Catalog (2) |
+| 56- 57  | I2     | ---    | q_zspec   | ?=99 Quality of Spectroscopic Redshift (3) |
+| 59- 64  | F6.3   | ---    | zphot     | ?=-1.0 Photometric redshift |
+| 66      | I1     | ---    | POS       | Position flag (4) |
+| 68      | I1     | ---    | star      | Star flag (5) |
+| 70      | I1     | ---    | AGN       | AGN flag (6) |
+| 72- 77  | F6.3   | ---    | zlim      | z band magnitude limit (7) |
+| 79- 84  | F6.3   | mag    | kslim     | Ks band magnitude limit (8) |
+| 86- 90  | F5.3   | ---    | S/G       | Star-galaxy classifier of SExtractor (0 for galaxy, 1 for star) |
+
 </details>
 
 ****
