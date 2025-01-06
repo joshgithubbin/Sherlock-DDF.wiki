@@ -27,6 +27,39 @@ We present a sample of 383 X-ray selected galaxy groups and clusters with spectr
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes       | Format   | Units        | Label      | Explanations                                                                      |
+|-------------|----------|--------------|------------|----------------------------------------------------------------------------------|
+| 1-6         | I6       | ---          | Seq        | X-ray detection number in the 2XMMi-DR3 (1)                                       |
+| 10-13       | A4       | ---          | ---        | [2XMM]                                                                            |
+| 14          | A1       | ---          | n_2XMM     | [I] when 2XMMi release (Cat. IX/40)                                               |
+| 16-31       | A16      | ---          | 2XMM       | IAU name given in the 2XMMi-DR3 cat. (1)                                          |
+| 34-42       | F9.5     | deg          | RAdeg      | X-ray detection right ascension (J2000) (1)                                       |
+| 44-52       | F9.5     | deg          | DEdeg      | X-ray detection declination (J2000) (1)                                          |
+| 54-63       | I010     | ---          | ObsID      | XMM-Newton observation number (1)                                                 |
+| 65-70       | F6.4     | ---          | z          | Cluster redshift (identical to zs)                                               |
+| 72-75       | F4.2     | kpc/arcsec   | Scale      | Scale at the cluster redshift                                                    |
+| 77-83       | F7.2     | kpc          | R500       | Estimated radius R_500_ (mean density is 500 times the critical density of the Universe) |
+| 85-90       | F6.2     | 10^-17 W/m²  | Fcat       | X-ray flux in [0.5-2.0]keV band (1)                                              |
+| 92-95       | F4.2     | 10^-17 W/m²  | e_Fcat     | Error in Fcat                                                                    |
+| 97-102      | F6.2     | 10^35 W      | Lcat       | X-ray luminosity in [0.5-2]keV band (in 10^42 erg/s)                             |
+| 104-108     | F5.2     | 10^35 W      | e_Lcat     | Error in Lcat                                                                    |
+| 110-116     | F7.2     | 10^35 W      | L500       | X-ray bolometric luminosity within R_500_                                         |
+| 118-123     | F6.2     | 10^35 W      | e_L500     | Error in L500                                                                    |
+| 125-129     | F5.2     | 10^13 Msun   | M500       | Mass within R_500_                                                               |
+| 131-135     | F5.2     | 10^13 Msun   | e_M500     | Error in M500                                                                    |
+| 137-155     | I19      | ---          | BCG        | Id in the SDSS-DR10 of the likely BCG (2)                                         |
+| 157-165     | F9.5     | deg          | RABdeg     | Likely BCG right ascension (J2000) (2)                                            |
+| 167-175     | F9.5     | deg          | DEBdeg     | Likely BCG declination (J2000) (2)                                                |
+| 177-182     | F6.3     | mag          | rmag       | Likely BCG apparent magnitude in r-band                                           |
+| 184-189     | F6.4     | ---          | zs         | Cluster spectroscopic redshift (2)                                               |
+| 191-192     | I2       | ---          | Ns         | Number of cluster galaxies with spectra (2)                                       |
+| 194-199     | F6.4     | ---          | zp         | Cluster photometric redshift (2)                                                 |
+| 201-202     | I2       | ---          | Np         | Number of cluster galaxies with zp (2)                                           |
+| 204-209     | F6.2     | kpc          | Offset     | Optical/X-ray offset                                                              |
+| 211-245     | A35      | ---          | NED        | Literature name (NED)                                                             |
+| 247-255     | A9       | ---          | Note       | A note about the status of each cluster (3)                                       |
+
+
 </details>
 
 ****
