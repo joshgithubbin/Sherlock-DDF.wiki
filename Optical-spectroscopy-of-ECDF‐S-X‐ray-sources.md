@@ -45,6 +45,24 @@ Where "2" is secure, "1" for some uncertainty, "0" for no redshift. A +0.5 if in
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units  | Label     | Explanations |
+|---------|--------|--------|-----------|--------------|
+| 1- 3    | I3     | ---    | XID       | Lehmer et al., 2005 (Cat. J/ApJS/161/21) number (<[LBA2005] NNN> in Simbad) |
+| 5- 12   | F8.5   | deg    | RAdeg     | Right Ascension in decimal degrees (J2000) (1) |
+| 14- 22  | F9.5   | deg    | DEdeg     | Declination in decimal degrees (J2000) (1) |
+| 24- 30  | A7     | ---    | Cat       | Catalog associated with counterpart (2) |
+| 32- 34  | F3.1   | arcsec | Sep       | Separation between X-ray and its counterpart |
+| 36- 40  | F5.1   | ---    | LR        | Likelihood ratio (3) |
+| 42- 45  | F4.2   | ---    | Rel       | Reliability for true counterpart (4) |
+| 47- 50  | F4.1   | mag    | Rmag      | ? R band AB magnitude |
+| 52- 56  | F5.3   | ---    | zsp       | ? Counterpart spectroscopic redshift |
+| 58- 60  | F3.1   | ---    | q_zsp     | ? Quality flag on zspec (5) |
+| 62- 63  | I2     | ---    | r_zsp     | ? Spectroscopic catalog (G2) |
+| 65- 69  | A5     | ---    | Class     | Spectroscopic classification (G1) |
+| 71- 75  | F5.3   | ---    | zph       | ? Photometric redshift (6) |
+| 77- 81  | F5.3   | ---    | e_zph     | ? Lower limit uncertainty in zphot |
+| 83- 87  | F5.3   | ---    | E_zph     | ? Upper limit uncertainty in zphot |
+
 </details>
 
 ****
