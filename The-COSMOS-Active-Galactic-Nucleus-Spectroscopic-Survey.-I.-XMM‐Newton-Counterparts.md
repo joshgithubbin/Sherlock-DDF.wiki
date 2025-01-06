@@ -36,6 +36,21 @@ Based on observations with the NASA/ESA Hubble Space Telescope, obtained at the 
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes  | Format  | Units   | Label   | Explanations                                                        |
+|--------|---------|---------|---------|----------------------------------------------------------------------|
+| 1-7    | A7      | ---     | Sample  | SDSS/COSMOS                                                         |
+| 8-26   | A19     | ---     | Name    | SDSS or COSMOS object name (JHHMMSS.ss+DDMMSS.s)                    |
+| 28-38  | F11.7   | deg     | RAdeg   | Right Ascension in decimal degrees (J2000)                          |
+| 40-48  | F9.7    | deg     | DEdeg   | Declination in decimal degrees (J2000)                              |
+| 50-54  | F5.2    | ---     | imag    | HST/ACS i band AB magnitude from COSMOS                             |
+| 56-61  | F6.2    | ---     | S/N     | Signal-to-noise                                                     |
+| 63-67  | I5      | s       | ExpT    | Exposure time                                                       |
+| 69-73  | A5      | ---     | Type    | Source type (1)                                                     |
+| 75-81  | F7.4    | ---     | z       | ?=-1 Spectroscopic redshift                                         |
+| 83-89  | F7.4    | ---     | e_z     | ?=-1 The 1σ error in z                                              |
+| 91-92  | I2      | ---     | q_z     | Confidence note on z (2)                                            |
+
+
 </details>
 
 ****
