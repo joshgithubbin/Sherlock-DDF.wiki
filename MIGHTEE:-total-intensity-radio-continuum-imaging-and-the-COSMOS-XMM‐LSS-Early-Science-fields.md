@@ -31,6 +31,39 @@ No redshift metrics in catalogue.
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes      | Format  | Units     | Label        | Explanations                                                                 |
+|------------|---------|-----------|--------------|------------------------------------------------------------------------------|
+| 1-19       | A19     | ---       | ID           | Radio component identifier name in form JHHMMSS.SS+/-DDMMSS.S (NAME)         |
+| 21-29      | F9.5    | deg       | RAdeg        | Right Ascension (RA) (J2000) (G1)                                            |
+| 31-37      | F7.5    | deg       | e_RAdeg      | Mean 1σ positional uncertainty of right ascension (E_RA) (G1)               |
+| 39-45      | F7.5    | deg       | DEdeg        | Declination (DEC) (J2000) (G1)                                               |
+| 47-53      | F7.5    | deg       | e_DEdeg      | Mean 1σ positional uncertainty of declination (E_DEC) (G1)                  |
+| 55-63      | F9.7    | Jy        | Snu          | Integrated flux density at a given effective frequency ν_eff (S_INT) (G2)    |
+| 65-73      | F9.7    | Jy        | e_Snu        | Mean 1σ uncertainty of S_ν (E_S_INT)                                        |
+| 75-83      | F9.7    | Jy/beam   | Speak        | The peak brightness at ν_eff (S_PEAK)                                       |
+| 85-93      | F9.7    | Jy/beam   | e_Speak      | Mean 1σ uncertainty of S_peak (E_S_PEAK)                                    |
+| 95-104     | I10     | Hz        | nueff        | Observational effective frequency (NU_EFF) (G3)                              |
+| 106-114    | F9.7    | Jy        | S1.4         | Integrated flux density corrected to 1.4 GHz assuming ν_eff values (S_INT14) |
+| 116-124    | F9.7    | Jy        | e_S1.4       | Mean 1σ uncertainty of S1.4 (E_S_INT14)                                     |
+| 126-134    | F9.7    | Jy/beam   | Speak1.4     | The peak brightness corrected to 1.4 GHz assuming ν_eff values (S_PEAK14)   |
+| 136-144    | F9.7    | Jy/beam   | e_Speak1.4   | Mean 1σ uncertainty of Speak1.4 (E_S_PEAK14)                                |
+| 146-152    | F7.5    | deg       | MajAxis      | The major axis of the 2D Gaussian fitted to the source by PYBDSF (IM_MAJ)   |
+| 154-160    | F7.5    | deg       | e_MajAxis    | Mean 1σ uncertainty of MajAxis (E_IM_MAJ)                                   |
+| 162-168    | F7.5    | deg       | MinAxis      | The minor axis of the 2D Gaussian fitted to the source by PYBDSF (IM_MIN)   |
+| 170-176    | F7.5    | deg       | e_MinAxis    | Mean 1σ uncertainty of MinAxis (E_IM_MIN)                                   |
+| 178-182    | F5.1    | deg       | PA           | The position angle measured east of north (IM_PA)                           |
+| 184-188    | F5.1    | deg       | e_PA         | Mean 1σ uncertainty of PA (E_IM_PA)                                         |
+| 190-196    | F7.5    | deg       | ThetaM       | The major axis of the deconvolved source size (THETA_MAJ) (G6)              |
+| 198-206    | F9.5    | deg       | e_ThetaM     | Mean 1σ uncertainty of Θ_M (E_THETA_MAJ)                                    |
+| 208-214    | F7.5    | deg       | Thetam       | The minor axis of the deconvolved source size (THETA_MIN) (G6)              |
+| 216-224    | F9.5    | deg       | e_Thetam     | Mean 1σ uncertainty of Θ_m (E_THETA_MIN)                                    |
+| 226        | I1      | ---       | Res          | Resolved flag (equal to 1) if it satisfies our criterion (RESOLVED) (G7)    |
+| 228-236    | F9.7    | Jy/beam   | RMSnoise     | Average background rms noise around the component estimated by PYBDSF (ISL_RMS) |
+| 238-241    | I4      | ---       | IDgauss      | A unique identifier for the Gaussian component from the raw PYBDSF output (GAUS_ID) |
+| 243-246    | I4      | ---       | IDsrc        | A unique identifier for the source from the raw PYBDSF output (SRC_ID)      |
+| 248-251    | I4      | ---       | IDisl        | A unique identifier for the island from the raw PYBDSF output (ISL_ID)      |
+
+
 </details>
 
 ****
