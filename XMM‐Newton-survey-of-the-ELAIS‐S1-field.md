@@ -57,6 +57,85 @@ Classification as follows:
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units   | Label     | Explanations |
+|---------|--------|---------|-----------|--------------|
+| 1-  3   | I3     | ---     | XMMES1    | [1/479] XMM sequential number |
+| 5- 11   | F7.5   | deg     | RAdeg     | XMM Right ascension (J2000.0) |
+| 13- 21  | F9.5   | deg     | DEdeg     | XMM Declination (J2000.0) |
+| 23- 34  | E12.7  | mW/m²   | FX0.5-10  | Flux 0.5-10keV |
+| 36- 40  | F5.2   | ---     | SN0.5-10  | S/N in 0.5-10keV band |
+| 42- 53  | E12.7  | mW/m²   | e_FX0.5-10 | ?=99.0 Error on Flux 0.5-10keV |
+| 55- 66  | E12.7  | mW/m²   | FX2-10    | Flux 2-10keV band |
+| 68- 72  | F5.2   | ---     | SN2-10    | S/N in 2-10keV band |
+| 74- 85  | E12.7  | mW/m²   | e_FX2-10  | ?=99.0 Error on Flux 2-10keV |
+| 87- 98  | E12.7  | mW/m²   | FX0.5-2   | Flux 0.5-2keV band |
+| 100-104 | F5.2   | ---     | SNX0.5-2  | S/N in 0.5-2keV band |
+| 106-117 | E12.7  | mW/m²   | e_FX0.5-2 | ?=99.0 Error on Flux 0.5-2keV |
+| 119-130 | E12.7  | mW/m²   | FX5-10    | Flux 5-10 keV band |
+| 132-135 | F4.2   | ---     | SNFX5-10  | S/N in 5-10keV band |
+| 137-148 | E12.7  | mW/m²   | e_FX5-10  | ?=99.0 Error on Flux 5-10keV |
+| 150-153 | I4     | ---     | Chandra   | ?=-999 Chandra ID |
+| 155-163 | F9.6   | deg     | RACdeg    | ?=-9.9999 Chandra Right ascension (J2000.0) |
+| 165-173 | F9.5   | deg     | DECdeg    | ?=-99. Chandra Declination (J2000.0) |
+| 175     | I1     | ---     | covCh     | [0/1] Flag, if area is covered by Chandra observations (1=yes, 0=no) |
+| 177-182 | I6     | ---     | ESIS      | ?=0 ID in ESIS catalog |
+| 184-195 | F12.9  | deg     | RAEdeg    | ?=-9.9999 Right ascension (J2000.0) in ESIS catalog |
+| 199-211 | F13.9  | deg     | DEEdeg    | ?=-99. Declination (J2000.0) in ESIS catalog |
+| 213     | A1     | ---     | l_BmagE   | Limit flag on BmagE |
+| 214-219 | F6.3   | mag     | BmagE     | ?=99.0 B band magnitude (Vega) from ESIS catalog |
+| 221-227 | F7.4   | mag     | e_BmagE   | ?=99.0 B mag error |
+| 229     | A1     | ---     | l_VmagE   | Limit flag on VmagE |
+| 230-235 | F6.3   | mag     | VmagE     | ?=99.0 V band magnitude (Vega) from ESIS catalog |
+| 237-243 | F7.4   | mag     | e_VmagE   | ?=99.0 V mag error |
+| 245     | A1     | ---     | l_RmagE   | Limit flag on RmagE |
+| 246-251 | F6.3   | mag     | RmagE     | ?=99.0 R band magnitude (Vega) from ESIS catalog |
+| 253-259 | F7.4   | mag     | e_RmagE   | ?=99.0 R mag error |
+| 261-270 | F10.7  | deg     | RAVdeg    | ?=99. VIMOS/VLT Right ascension (J2000.0) |
+| 272-282 | F11.7  | deg     | DEVdeg    | ?=99. VIMOS/VLT Declination (J2000.0) |
+| 284     | A1     | ---     | l_RmagBest| Limit flag on RmagBest |
+| 285-289 | F5.2   | mag     | RmagBest  | ?=99. R band magnitude (Vega) from VIMOS (mag_best) |
+| 291-295 | F5.2   | mag     | e_RmagBest| ?=99.0 R mag error |
+| 297-303 | F7.4   | ---     | Rell      | ?=99.0 Ellipticity in R band |
+| 305-306 | I2     | ---     | Rflg      | ?=99 Sextractor flags in R band |
+| 308-314 | F7.2   | ---     | Rs/g      | ?=99.0 Star/galaxy separation in R band (0 for galaxy) |
+| 316-320 | F5.3   | ---     | ProbOpt   | Chance coincidence probability (R band) |
+| 322-326 | F5.2   | arcsec  | DXOpt     | ?=99.0 X-ray to optical position offset |
+| 329-337 | F9.6   | deg     | RAOdeg    | ?=-99.0 J-band Right ascension (J2000.0) |
+| 339-347 | F9.5   | deg     | DEOdeg    | ?=-99.0 J-band Declination (J2000.0) |
+| 349-353 | F5.2   | mag     | JmagBest  | ?=99.0 J band magnitude (Vega) |
+| 355-359 | F5.2   | mag     | e_JmagBest| ?=99.0 J mag error |
+| 361     | A1     | ---     | l_Kmag    | Limit flag on Kmag |
+| 362-366 | F5.2   | mag     | Kmag      | ?=99.0 K band magnitude (Vega) (mag_best) |
+| 368-374 | F7.4   | mag     | e_Kmag    | ?=99.0 K mag error |
+| 376-384 | F9.4   | ---     | Kell      | ?=99.0 Ellipticity in K band |
+| 386-387 | I2     | ---     | Kflg      | ?=99 Sextractor flags in K band |
+| 389-393 | F5.2   | ---     | Ks/g      | ?=99.0 Star/galaxy separation in K band (0 for galaxy) |
+| 395-400 | I6     | ---     | IRAC      | ?=0 Swire IRAC ID |
+| 402-411 | F10.6  | deg     | RAIdeg    | ?=-99.0 IRAC Right ascension (J2000.0) |
+| 413-421 | F9.5   | deg     | DEIdeg    | ?=-99.0 IRAC Declination (J2000.0) |
+| 423-430 | F8.2   | uJy     | F3.6um    | ?=-999.0 IRAC 3.6um flux |
+| 432-436 | F5.2   | uJy     | e_F3.6um  | ?=99.0 IRAC 3.6um flux error |
+| 437-445 | F9.2   | uJy     | F4.5um    | ?=-999.0 IRAC 4.5um flux |
+| 447-451 | F5.2   | uJy     | e_F4.5um  | ?=99.0 IRAC 4.5um flux error |
+| 453-460 | F8.2   | uJy     | F5.8um    | ?=-999.0 IRAC 5.8um flux |
+| 462-466 | F5.2   | uJy     | e_F5.8um  | ?=99.0 IRAC 5.8um flux error |
+| 468-475 | F8.2   | uJy     | F8.0um    | ?=-999.0 IRAC 8.0um flux |
+| 478-482 | F5.2   | uJy     | e_F8.0um  | ?=99.0 IRAC 8.0um flux error |
+| 484-491 | F8.2   | uJy     | F24um     | ?=-999.0 MIPS 24um flux |
+| 494-498 | F5.2   | uJy     | e_F24um   | ?=99.0 MIPS 24um flux error |
+| 500-504 | F5.2   | arcsec  | DXIR      | ?=-9.0 X-ray to IRAC position offset |
+| 506-511 | F6.3   | ---     | ProbIR    | ?=-9.0 Chance coincidence probability (IRAC 3.6 micron) |
+| 513-515 | F3.1   | ---     | Tel       | Photometry from: 2.2=ESO/WFI 8.0=VIMOS/VLT |
+| 517-520 | I4     | ---     | SpID      | Spectrum ID (unexplained) |
+| 522-526 | I5     | ---     | SpCode    | Spectrum code (unexplained) |
+| 528-534 | F7.4   | ---     | z         | ?=-9.0 or -1.0 Spectroscopic redshift |
+| 536-539 | F4.1   | ---     | q_z       | ?=-9.0 Redshift quality flag (1) |
+| 541-542 | I2     | ---     | Class     | ?=-9.0 Classification (2) |
+| 544-546 | I3     | ---     | Inst      | Instrument (3) |
+| 548-549 | I2     | ---     | SED       | ?=0 SED classification (4) |
+| 551-557 | F7.4   | ---     | zpho      | ?=-1.0 Best fit Photometric redshift |
+| 559-575 | E17.8  | ---     | chi2      | ?=0.0 Chi squared for Photometric redshift fit |
+
 </details>
 
 ****
