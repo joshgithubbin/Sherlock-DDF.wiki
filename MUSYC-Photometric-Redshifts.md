@@ -44,6 +44,25 @@ Based (in part) on data collected at Subaru Telescope, which is operated by the 
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format  | Units     | Label      | Explanations                                                                        |
+|---------|---------|-----------|------------|------------------------------------------------------------------------------------|
+| 2- 6    | I5      | ---       | Seq        | [0/84401] Sequential Object Identifier                                              |
+| 10- 19  | F10.6   | deg       | RAdeg      | Right ascension J2000 from SExtractor                                               |
+| 24- 33  | F10.6   | deg       | DEdeg      | Declination J2000 from SExtractor                                                  |
+| 42      | I1      | ---       | X          | [0/1] Flag 1 if detected source is an X-ray Counterpart (Cardamone et al. 2008)     |
+| 46- 51  | F6.3    | ---       | zsp        | ?=-1 Best Spectroscopic redshift                                                   |
+| 59- 60  | I2      | ---       | r_zsp      | [1/24]?=-1 Catalog from which adopted spectroscopic redshift is taken (5)          |
+| 66- 67  | I2      | ---       | q_zsp      | ?=-1 Quality Flag from Original Survey (5)                                          |
+| 70- 76  | F7.3    | ---       | zph        | ?=-99.000 Redshift estimate from EAzY                                               |
+| 79- 85  | F7.3    | ---       | E_zph      | ?=-99.000 68% confidence lower limit EAzY                                          |
+| 88- 94  | F7.3    | ---       | e_zph      | ?=-99.000 68% confidence upper limit EAzY                                          |
+| 96-103  | F8.3    | ---       | chizph     | ?=-99.000 Chi-squared value of EAzY best fit template combination                   |
+| 105-112 | F8.3    | ---       | q_zph      | ?=-99.000 Quality Flag from EAzY (best <=1)                                         |
+| 120     | I1      | ---       | S/G2       | [0/1] 1 if EAzY fit to stellar template is preferred                                |
+| 124-129 | F6.2    | mag       | FVRF       | ?=99.00 Rest-frame V-band flux from EAzY                                           |
+| 134-138 | F5.2    | mag       | U-VRF      | ?=99.00 Rest-frame U-V band color from EAzY                                         |
+| 143-147 | F5.2    | mag       | V-JRF      | ?=99.00 Rest-frame V-J band color from EAzY                                         |
+
 </details>
 
 ****
