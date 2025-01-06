@@ -44,6 +44,21 @@ Quality code for z (2=reliable)
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format  | Units     | Label    | Explanations                                                                      |
+|---------|---------|-----------|----------|----------------------------------------------------------------------------------|
+| 1- 4    | I4      | ---       | Seq      | Running identification number                                                    |
+| 6- 25   | A20     | ---       | ESIS     | ESIS identification from Berta et al., 2006, Cat. <J/A+A/451/881>                |
+| 27- 33  | F7.5    | deg       | RAdeg    | Right Ascension in decimal degrees (J2000)                                       |
+| 35- 43  | F9.5    | deg       | DEdeg    | Declination in decimal degrees (J2000)                                           |
+| 45- 49  | F5.2    | mag       | Rmag     | R band Vega magnitude                                                             |
+| 51- 55  | F5.3    | ---       | z        | Redshift (spectroscopic)                                                          |
+| 57- 59  | F3.1    | ---       | q_z      | Quality code for z (2=reliable) (1)                                               |
+| 61      | I1      | ---       | Class    | [1/5] Spectroscopic classification code (2)                                       |
+| 63- 88  | A26     | ---       | SWIRE    | SWIRE identification name, SWIRE3_JHHMMSS.ss+DDMMSS.s (3)                        |
+| 90- 96  | F7.4    | [uJy]     | S3.6um   | ? Log of 3.6 micron band flux density                                             |
+| 98-104  | F7.4    | [uJy]     | S24um    | ? Log of 24 micron band flux density                                              |
+| 106-108 | I3      | ---       | XMMES1   | ? XMM source name (4)                                                             |
+
 </details>
 
 ****
