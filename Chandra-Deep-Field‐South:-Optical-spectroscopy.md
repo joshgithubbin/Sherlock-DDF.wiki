@@ -41,6 +41,36 @@ Quality flags as follows:
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units  | Label    | Explanations |
+|---------|--------|--------|----------|--------------|
+| 1-  3   | I3     | ---    | EName    | ? Extended source name |
+| 5       | A1     | ---    | f_EName  | [wn] Source association (1) |
+| 7-  9   | I3     | ---    | [GZW2002]| Unique Detection identification number, [GZW2002] XID NNN in Simbad (G1) (2) |
+| 10      | A1     | ---    | m_[GZW2002] | [a-e] Multiplicity index on [GZW2002] (G1) |
+| 11      | A1     | ---    | n_[GZW2002] | [*] *: Extended X-ray objects |
+| 13- 23  | A11    | ---    | Mask     | Mask designations |
+| 25- 26  | I2     | h      | RAh      | Hour of Right Ascension (J2000) (3) |
+| 28- 29  | I2     | min    | RAm      | Minute of Right Ascension (J2000) (3) |
+| 31- 35  | F5.2   | s      | RAs      | Second of Right Ascension (J2000) (3) |
+| 37      | A1     | ---    | DE-      | Sign of the Declination (J2000) (3) |
+| 38- 39  | I2     | deg    | DEd      | Degree of Declination (J2000) (3) |
+| 41- 42  | I2     | arcmin | DEm      | Arcminute of Declination (J2000) (3) |
+| 44- 47  | F4.1   | arcsec | DEs      | Arcsecond of Declination (J2000) (3) |
+| 49- 53  | F5.2   | mag    | Rmag     | ? The R band magnitude (Vega) |
+| 54      | A1     | ---    | f_Rmag   | [XW-] Flag on Rmag (G2) |
+| 56      | A1     | ---    | l_R-K    | Limit flag on R-K |
+| 57- 61  | F5.2   | mag    | R-K      | ? The (R-K) color (Vega) |
+| 62- 63  | A2     | ---    | f_R-K    | Flag on R-K (G3) |
+| 65- 68  | F4.1   | [10-7W]| logLX    | ? Log base 10 of the 0.5-10keV luminosity (4) |
+| 70- 74  | F5.2   | ---    | HR       | Hardness ratio (G4) |
+| 76- 80  | F5.3   | ---    | z        | ? Best redshift estimate (5) |
+| 82- 87  | A6     | ---    | OClass   | Optical classification (6) |
+| 89- 97  | A9     | ---    | XClass   | X-ray classification (7) |
+| 99-101  | F3.1   | ---    | Qual     | Redshift reliability determination (8) |
+| 102     | A1     | ---    | f_Qual   | [+] +: we consider the identification final for the X-ray source |
+| 104-161 | A58    | ---    | Comm     | Additional comments (9) |
+
+
 </details>
 
 ****
