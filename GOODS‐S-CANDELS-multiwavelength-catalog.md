@@ -29,6 +29,84 @@ We present a UV to mid-infrared multi-wavelength catalog in the CANDELS/GOODS-S 
 ## Catalogue Schema
 <details>
 <summary>Collapse Table </summary>
+| Bytes   | Format  | Units     | Label    | Explanations                                                                      |
+|---------|---------|-----------|----------|----------------------------------------------------------------------------------|
+| 1-5     | I5      | ---       | Seq      | F160W SExtractor running sequence number                                          |
+| 7-24    | A18     | ---       | ---      | [CANDELS_GDS_F160W_]                                                              |
+| 25-43   | A19     | ---       | Name     | IAU name (JHHMMSS.ss+DDMMSS.s)                                                    |
+| 45-54   | F10.7   | deg       | RAdeg    | [52.9/53.3] F160W right ascension (J2000) (RA)                                   |
+| 56-66   | F11.7   | deg       | DEdeg    | [-28/-27.6] F160W declination (J2000) (DEC)                                      |
+| 68-73   | F6.2    | mag       | Hlim     | [26.3/30.3]?=-99 F160W limiting magnitude (AB) (F160W_LIMITING_MAGNITUDE) (1)    |
+| 75      | I1      | ---       | Q        | [0/3]? Source reliability (0=ok) (2)                                              |
+| 77-81   | F5.3    | ---       | S/G      | [0/1] F160W SExtractor S/G classifier output (0=galaxy, 1=star) (CLASS_STAR)     |
+| 83-94   | E12.6   | uJy       | FU       | [-210.1/2603] Blanco/CTIO U flux                                                  |
+| 96-106  | E11.6   | uJy       | e_FU     | [0/0.08] FU uncertainty                                                           |
+| 108-118 | E11.6   | ---       | w_FU     | [84507/118675] Blanco/CTIO U weight                                               |
+| 120-131 | E12.6   | uJy       | FUv      | [-0.4/774] VLT/VIMOS U flux                                                      |
+| 133-143 | E11.6   | uJy       | e_FUv    | [0/0.3] FUv uncertainty                                                           |
+| 145-155 | E11.6   | ---       | w_FUv    | [0.01/0.05] VLT/VIMOS U weight                                                   |
+| 157-168 | E12.6   | uJy       | F435W    | [-0.7/333]?=-99 HST/ACS F435W flux                                               |
+| 170-181 | E12.6   | uJy       | e_F435W  | [0/2.5]?=-99 F435W uncertainty                                                    |
+| 183-193 | E11.6   | ---       | w_F435W  | [0/148492]?=0 ACS F435W weight (3)                                               |
+| 195-206 | E12.6   | uJy       | F606W    | [-0.5/965]?=-99 HST/ACS F606W flux                                               |
+| 208-219 | E12.6   | uJy       | e_F606W  | [0/2.9]?=-99 F606W uncertainty                                                    |
+| 221-231 | E11.6   | ---       | w_F606W  | [0/151645]?=0 ACS F606W weight (3)                                               |
+| 233-244 | E12.6   | uJy       | F775W    | [-0.4/1481]?=-99 HST/ACS F775W flux                                               |
+| 246-257 | E12.6   | uJy       | e_F775W  | [0/7.8]?=-99 F775W uncertainty                                                    |
+| 259-269 | E11.6   | ---       | w_F775W  | [0/361449]?=0 ACS F775W weight (3)                                               |
+| 271-282 | E12.6   | uJy       | F814W    | [-1.5/1884]?=-99 HST/ACS F814W flux                                              |
+| 284-295 | E12.6   | uJy       | e_F814W  | [0/6.1]?=-99 F814W uncertainty                                                   |
+| 297-307 | E11.6   | ---       | w_F814W  | [0/35593]?=0 ACS F814W weight (3)                                                |
+| 309-320 | E12.6   | uJy       | F850LP   | [-3.5/2163]?=-99 HST/ACS F850LP flux                                             |
+| 322-333 | E12.6   | uJy       | e_F850LP | [0/4.8]?=-99 F850LP uncertainty                                                  |
+| 335-345 | E11.6   | ---       | w_F850LP | [0/366976]?=0 ACS F850LP weight (3)                                              |
+| 347-358 | E12.6   | uJy       | F098M    | [-1.6/10005]?=-99 HST/WFC3 F098M flux                                            |
+| 360-371 | E12.6   | uJy       | e_F098M  | [0/1.3]?=-99 F098M uncertainty                                                   |
+| 373-383 | E11.6   | ---       | w_F098M  | [0/9655]?=0 WFC3 F098M weight (3)                                                |
+| 385-396 | E12.6   | uJy       | F105W    | [-68.4/11423]?=-99 HST/WFC3 F105W flux                                           |
+| 398-409 | E12.6   | uJy       | e_F105W  | [0/2.8]?=-99 F105W uncertainty                                                   |
+| 411-421 | E11.6   | ---       | w_F105W  | [0/76124]?=0 WFC3 F105W weight (3)                                               |
+| 423-434 | E12.6   | uJy       | F125W    | [-0.5/11714]?=-99 HST/WFC3 F125W flux                                           |
+| 436-447 | E12.6   | uJy       | e_F125W  | [0/2.5]?=-99 F125W uncertainty                                                   |
+| 449-459 | E11.6   | ---       | w_F125W  | [0/107528]?=0 WFC3 F125W weight (3)                                              |
+| 461-472 | E12.6   | uJy       | F160W    | [-0.1/11446]?=-99 HST/WFC3 F160W flux                                           |
+| 474-485 | E12.6   | uJy       | e_F160W  | [0/0.8]?=-99 F160W uncertainty                                                   |
+| 487-497 | E11.6   | ---       | w_F160W  | [0/159492]?=0 WFC3 F160W weight (3)                                              |
+| 499-510 | E12.6   | uJy       | FKsI     | [-1.1/7370]?=-99 VLT/ISAAC Ks flux                                               |
+| 512-523 | E12.6   | uJy       | e_FKsI   | [0.03/0.8]?=-99 FKsI uncertainty                                                 |
+| 525-535 | E11.6   | ---       | w_FKsI   | [0/255]?=0 VLT/ISAAC KS weight                                                   |
+| 537-548 | E12.6   | uJy       | FKsH     | [-0.5/3342]?=-99 VLT/HAWK-I Ks flux                                              |
+| 550-561 | E12.6   | uJy       | e_FKsH   | [0/1]?=-99 FKsH uncertainty                                                     |
+| 563-573 | E11.6   | ---       | w_FKsH   | [0/336]?=0 HAWK-I Ks weight                                                     |
+| 575-586 | E12.6   | uJy       | Fch1     | [-1734.1/4843] Spitzer/IRAC 3.5um (CH1) flux                                     |
+| 588-598 | E11.6   | uJy       | e_Fch1   | [0.04/1.5] Fch1 uncertainty                                                      |
+| 600-610 | E11.6   | ---       | w_Fch1   | [124/4399] IRAC CH1 weight                                                       |
+| 612-623 | E12.6   | uJy       | Fch2     | [-236/2120] Spitzer/IRAC 4.5um (CH2) flux                                        |
+| 625-635 | E11.6   | uJy       | e_Fch2   | [0.03/0.8] Fch2 uncertainty                                                      |
+| 637-647 | E11.6   | ---       | w_Fch2   | [368/5390] IRAC CH2 weight                                                       |
+| 649-660 | E12.6   | uJy       | Fch3     | [-1726/2685] Spitzer/IRAC 5.8um (CH3) flux                                       |
+| 662-673 | E12.6   | uJy       | e_Fch3   | [0.2/279307]?=-99 FCH3 uncertainty                                               |
+| 675-685 | E11.6   | ---       | w_Fch3   | [0/576826]?=0 IRAC CH3 WEIGHT                                                   |
+| 687-698 | E12.6   | uJy       | Fch4     | [-330.1/8822] Spitzer/IRAC 8um (CH4) flux                                        |
+| 700-710 | E11.6   | uJy       | e_Fch4   | [0.2/60476] Fch4 uncertainty                                                    |
+| 712-722 | E11.6   | ---       | w_Fch4   | [626/60270] IRAC CH4 weight                                                     |
+| 724-735 | E12.6   | uJy       | FI(H)    | [-1.4/11838] F160W isophotal flux (FLUX_ISO) (4)                                |
+| 737-747 | E11.6   | uJy       | e_FI(H)  | FI(H) uncertainty                                                                |
+| 749-760 | E12.6   | uJy       | FA(H)    | [-0.002/11446] SExtractor F160W (FLUX_AUTO)                                      |
+| 762-772 | E11.6   | uJy       | e_FA(H)  | [0.0008/9.8] FA(H) uncertainty                                                   |
+| 774-781 | F8.4    | pix       | FWHM(H)  | [-9.6/521.4] FWHM of F160W (1 pixel=0.06 arcsec) (FWHM_IMAGE)                     |
+| 783-789 | F7.3    | pix       | a(H)     | [0.5/181] F160W SExtractor profile RMS along major axis (A_IMAGE)               |
+| 791-796 | F6.3    | pix       | b(H)     | [0.2/42] F160W SExtractor profile RMS along minor axis (B_IMAGE)                |
+| 798-803 | F6.3    | ---       | r1(H)    | [0/11.9] F160W SExtractor Kron aperture in units of A or B (KRON_RADIUS)         |
+| 805-811 | F7.3    | pix       | Fr1(H)   | [-1.3/113] F160W SExtractor 20% of light radius (FLUX_RADIUS_1)                   |
+| 813-819 | F7.3    | pix       | Fr2(H)   | [-3.3/172] F160W SExtractor 50% of light radius (FLUX_RADIUS_2)                   |
+| 821-828 | F8.3    | pix       | Fr3(H)   | [-304/253] F160W SExtractor 80% of light radius (FLUX_RADIUS_3)                   |
+| 830-834 | F5.1    | deg       | PA       | [-90/90] F160W SExtractor position angle (CCW/x) (THETA_IMAGE)                   |
+| 835-836 | A2      | ---       | ---      | [0]                                                                              |
+| 838-844 | F7.3    | ---       | FHap     | [-28/470] F160W FLUX_AUTO / FLUX_ISO, applied to ACS and WFC3 bands (APCORR)     |
+| 846     | I1      | ---       | H/C      | [0/1] Source is a hot detection (1) or a cold detection (0) (HOT_FLAG)            |
+| 848-852 | I5      | pix2      | A(H)     | [4/90330] SExtractor F160W isophotal area (filtered) above detection threshold (ISOAREAF_IMAGE) |
+| 853-855 | A3      | ---       | ---      | [.00]                                                                            |
 
 </details>
 
