@@ -26,6 +26,16 @@ It is well-known that a galaxy’s environment has a fundamental influence in sh
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes  | Format | Units   | Label   | Explanations                                                                               |
+|--------|--------|---------|---------|-------------------------------------------------------------------------------------------|
+| 1-6    | I6     | ---     | Seq     | Running sequence number                                                                   |
+| 8-16   | F9.5   | deg     | RAdeg   | Right Ascension in decimal degrees (J2000)                                               |
+| 18-24  | F7.5   | deg     | DEdeg   | Declination in decimal degrees (J2000)                                                   |
+| 26-31  | F6.4   | ---     | zph     | [0.05/3.2] Ilbert et al. 2013, J/A+A/556/A55, photometric redshift                       |
+| 33-37  | F5.2   | mag     | Ksmag   | [15/24] McCracken et al. 2012, J/A+A/544/A156, KS_AUTO magnitude                         |
+| 39-45  | F7.4   | [-]     | logdel  | [-1.9/1.5]? log overdensity kernel (1)                                                   |
+
+
 </details>
 
 ****
