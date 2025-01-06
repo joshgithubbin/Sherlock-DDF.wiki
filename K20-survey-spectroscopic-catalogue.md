@@ -27,6 +27,25 @@ The K20 survey is a near infrared-selected, deep (Ks < 20) redshift survey targe
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units  | Label     | Explanations |
+|---------|--------|--------|-----------|--------------|
+| 1- 11   | A11    | ---    | Seq       | K20 identification number, CDFS_NNNNN or q0055_NNNNN |
+| 13- 14  | I2     | h      | RAh       | Right ascension (J2000.0) |
+| 16- 17  | I2     | min    | RAm       | Right ascension (J2000.0) |
+| 19- 24  | F6.3   | s      | RAs       | Right ascension (J2000.0) |
+| 26      | A1     | ---    | DE-       | Declination sign (J2000.0) |
+| 27- 28  | I2     | deg    | DEd       | Declination (J2000.0) |
+| 30- 31  | I2     | arcmin | DEm       | Declination (J2000.0) |
+| 33- 37  | F5.2   | arcsec | DEs       | Declination (J2000.0) |
+| 39- 43  | F5.2   | mag    | Ksmag     | Total (SExtractor BEST) Ks-band magnitude |
+| 45- 48  | F4.2   | mag    | R-K       | R-K colour index, measured in a 2"-diameter aperture corrected to total |
+| 50- 54  | F5.3   | ---    | z         | ? Spectroscopic redshift |
+| 55      | A1     | ---    | ---       | [I] (indef) when no redshift (q_z=-1) |
+| 56- 57  | I2     | ---    | q_z       | [-1/1]? Quality flag on redshift (1) |
+| 59- 61  | A3     | ---    | Class     | Spectroscopic classes code (2) |
+| 63- 79  | A17    | ---    | FileName  | Spectra file name in "sp" subdirectory |
+| 81- 92  | A12    | ---    | Com       | Comment |
+
 </details>
 
 ****
