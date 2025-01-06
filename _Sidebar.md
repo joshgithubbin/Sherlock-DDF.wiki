@@ -55,9 +55,9 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/K20-survey-spectroscopic-catalogue">K20 Survey Spectroscopic Catalogue</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshifts-from-VIMOS-VLT-Deep-Survey>Redshifts from VIMOS VLT Deep Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/KX-redshift-survey">KX Redshift Survey</a></li>
-                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Optical-spectroscopy-of-ECDF%E2%80%90S-X%E2%80%90ray-sources"></a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Optical-spectroscopy-of-ECDF%E2%80%90S-X%E2%80%90ray-sources">Optical spectroscopy of ECDFS X-Ray Sources</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA-survey-of-CDF%E2%80%90S">VLA Survey of CDFS</a></li>
-                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi%E2%80%90colour-data"</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi%E2%80%90colour-data">Chandra Deep Field South multi-colour data</a></li>
 		</ul>
 </details></li>
 <li><details>
