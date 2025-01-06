@@ -57,6 +57,7 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/KX-redshift-survey">KX Redshift Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA-survey-of-CDF%E2%80%90S">VLA Survey of CDFS</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi%E2%80%90colour-data">Chandra Deep Field South multi-colour data</a></li>
+                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-redshifts-of-X%E2%80%90ray-sources-in-CDF%E2%80%90S">Photometric Redshift of X-Ray Sources in the Chandra Deep Field-South</a></li>
 		</ul>
 </details></li>
 <li><details>
@@ -74,7 +75,6 @@
                  <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/CFHQSIR-survey">CFHQSIR</a></li>
                  <li><a href=https://github.com/joshgithubbin/Sherlock-DDF/wiki/GOODS%E2%80%90S-CANDELS-multiwavelength-catalog">GOOD-S CANDELS Multiwavelength Catalog</a></li>
                  <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi%E2%80%90colour-data">Chandra Deep Field South multi-colour data</a></li>
-                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-redshifts-of-X%E2%80%90ray-sources-in-CDF%E2%80%90S">Photometric Redshift of X-Ray Sources in the Chandra Deep Field-South</a></li>
 		</ul>
 </details></li>
 <li><details>
