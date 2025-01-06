@@ -33,6 +33,27 @@ In this paper we present preliminary spectroscopic results from a small-area fai
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units  | Label      | Explanations |
+|---------|--------|--------|------------|--------------|
+| 1- 4    | A4     | ---    | [CWG2001]  | Designation (1) |
+| 6       | I1     | h      | RAh        | Right ascension (J2000.0) |
+| 8- 9    | I2     | min    | RAm        | Right ascension (J2000.0) |
+| 11- 15  | F5.2   | s      | RAs        | Right ascension (J2000.0) |
+| 17      | A1     | ---    | DE-        | Declination sign (J2000.0) |
+| 18- 19  | I2     | deg    | DEd        | Declination (J2000.0) |
+| 21- 22  | I2     | arcmin | DEm        | Declination (J2000.0) |
+| 24- 27  | F4.1   | arcsec | DEs        | Declination (J2000.0) |
+| 29- 33  | F5.2   | mag    | Umag       | ? Bessel U magnitude |
+| 35- 39  | F5.2   | mag    | Bmag       | ? Bessel B magnitude |
+| 41- 45  | F5.2   | mag    | Vmag       | ? Bessel V magnitude |
+| 47- 51  | F5.2   | mag    | Rmag       | ? Bessel R magnitude |
+| 53- 57  | F5.2   | mag    | Jmag       | J magnitude |
+| 59- 63  | F5.2   | mag    | Kmag       | K magnitude |
+| 65- 68  | F4.2   | ---    | S/GK       | K-band SExtractor stellarity parameter (star=1, galaxy=0) |
+| 70- 74  | F5.3   | ---    | z          | ? Redshift |
+| 76- 81  | A6     | ---    | Type       | Type of object (Gal or QSO) (2) |
+| 83-131  | A49    | ---    | Lines      | Spectral features, both absorption and emission |
+
 </details>
 
 ****
