@@ -55,6 +55,17 @@ Flags as follows:
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units  | Label     | Explanations |
+|---------|--------|--------|-----------|--------------|
+| 1- 19   | A19    | ---    | HST-GOODS | HST UAI designation (JHHMMSS.ss+DDMMSS.s) |
+| 21- 26  | I6     | ---    | VCDFS     | VVDS-CDFS sequential number |
+| 28- 37  | F10.7  | deg    | RAdeg     | Right ascension in decimal degrees (J2000) |
+| 39- 48  | F10.6  | deg    | DEdeg     | Declination in decimal degrees (J2000) |
+| 50- 55  | F6.4   | ---    | z         | Redshift |
+| 57- 58  | I2     | ---    | f_z       | Flag on z (1) |
+| 60- 66  | F7.4   | mag    | Imag      | VVDS I band AB magnitude (MAG_AUTO_I) |
+
+
 </details>
 
 ****
