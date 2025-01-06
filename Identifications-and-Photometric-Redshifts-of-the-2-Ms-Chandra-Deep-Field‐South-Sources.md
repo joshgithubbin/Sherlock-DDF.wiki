@@ -29,6 +29,21 @@ We present reliable multiwavelength identifications and high-quality photometric
 <details>
 <summary>Collapse Table </summary>
 
+| Bytes   | Format | Units    | Label   | Explanations |
+|---------|--------|----------|---------|--------------|
+| 1-  3   | I3     | ---      | [LBB2008] | Running source index number (J/ApJS/179/19) |
+| 5- 10   | F6.3   | ---      | zs      | ?=-1 Spectroscopic redshift |
+| 12- 17  | F6.3   | ---      | zp      | ?=-1 ZEBRA derived photometric redshift (3) |
+| 19- 24  | F6.3   | ---      | zLow    | ?=-1 Lower 1{sigma} redshift confidence interval |
+| 26- 31  | F6.3   | ---      | zUp     | ?=-1 Upper 1{sigma} redshift confidence interval |
+| 33- 34  | I2     | ---      | NDet    | Number of filters source is detected |
+| 36- 37  | I2     | ---      | NFilt   | Number of filters used in the zp calculation |
+| 39- 43  | F5.2   | ---      | chi2    | Reduced {chi}^2^ of best-fit result |
+| 45- 50  | F6.3   | ---      | Azp     | ?=-1 Alternative photometric redshift |
+| 52- 56  | F5.2   | ---      | Achi2   | ?=-1 Reduced {chi}^2^ for alternative zp |
+| 58      | I1     | ---      | ODet    | [0/1] X-ray source detected in optical? (4) |
+| 60- 61  | I2     | ---      | r_zs    | ?=-1 zs reference code (5) |
+
 </details>
 
 ****
