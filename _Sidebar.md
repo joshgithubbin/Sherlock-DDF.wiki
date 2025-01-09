@@ -39,6 +39,7 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/K20-survey-spectroscopic-catalogue">K20 Survey Spectroscopic Catalogue</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/KX-redshift-survey">KX Redshift Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA-survey-of-CDF%E2%80%90S">VLA Survey of CDFS</a></li>
+                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshifts-from-VIMOS-VLT-Deep-Survey">Redshifts from VIMOS VLT Deep Survey</a></li>
 		</ul>
 </details></li>
 <li><details>
@@ -55,7 +56,6 @@
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/ALHAMBRA-Survey">The ALHAMBRA Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS-Density-Survey">COSMOS Density Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM%E2%80%90Newton-survey-of-the-ELAIS%E2%80%90S1-field">XMM-Newton Survey for the ELAIS-S1 field</a></li>
-                <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshifts-from-VIMOS-VLT-Deep-Survey">Redshifts from VIMOS VLT Deep Survey</a></li>
                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi%E2%80%90colour-data">Chandra Deep Field South multi-colour data</a></li>
                  <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-redshifts-of-X%E2%80%90ray-sources-in-CDF%E2%80%90S">Photometric Redshift of X-Ray Sources in the Chandra Deep Field-South</a></li>
 		</ul>
