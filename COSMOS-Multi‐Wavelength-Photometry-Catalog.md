@@ -19,7 +19,7 @@ It is important to pay attention to the flag columns at the end of the catalog. 
 **COSMOS:** 438,226 objects within 2 degrees of pointing
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS-COSMOS-Photometry.png?raw=true)
-![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS_COSMOS-Photometry_stacked_histogram.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Plots/COSMOS/COSMOS/COSMOS_COSMOS-Photometry_stacked_histogram.png?raw=true)
 
 **Published:** September 2007
 
