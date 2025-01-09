@@ -74,7 +74,6 @@
                  <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-VIRMOS-deep-imaging-survey.">VIRMOS</a></li>
                  <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/CFHQSIR-survey">CFHQSIR</a></li>
                  <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/GOODS%E2%80%90S-CANDELS-multiwavelength-catalog">GOOD-S CANDELS Multiwavelength Catalog</a></li>
-                 <li><a href="https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi%E2%80%90colour-data">Chandra Deep Field South multi-colour data</a></li>
 		</ul>
 </details></li>
 <li><details>
