@@ -473,11 +473,12 @@ We present an X-ray point-source catalogue from the XMM-Large Scale Structure (X
 | 872     | A1       | ---     | n_YmagH   | [i] i for infinity                           |
 | 873-896 | F24.20   | mag     | e_YmagH   | ?=-99 rms uncertainty on YmagH               |
 | 898     | I1       | ---     | MatchFlg  | [1/2] Matching flag (1)                      |
-</details>
 
 **Note**: For the most-probable counterparts the flag is set to 1.
    For other counterparts that are almost as likely as the most-probable
    counterpart (i.e. with p_i_>=p_iBest_), the flag is set to 2.
+
+</details>
 
 <details>
 <summary>tablec.dat catalogue schema</summary>
