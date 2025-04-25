@@ -1,1 +1,0 @@
-_**Authors:** jweston04@qub.ac.uk , Queen's University Belfast ; D. Young, Queen's University Belfast_

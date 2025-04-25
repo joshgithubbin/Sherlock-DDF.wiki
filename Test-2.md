@@ -1,1 +1,0 @@
-[view ReadMe](https://github.com/joshgithubbin/Sherlock-DDF/wiki/GOODS%E2%80%90S-CANDELS-multiwavelength-catalog)
