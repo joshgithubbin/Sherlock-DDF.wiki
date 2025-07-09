@@ -6,6 +6,20 @@ Every night for a decade, Rubin Observatory will take images of the sky using a 
 
 In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of observing time will be dedicated to other programs, including mini-surveys and intensive observation of a set of Deep Drilling Fields. Deeper coverage and more frequent temporal sampling (in at least some of the ugrizy filters) will be obtained for the Deep Drilling Fields than for typical points on the sky. The full Deep Drilling Field program will address a broad range of science topics, including Solar System, Galactic, and extragalactic studies.
 
+## Catalogue Ranking System
+
+| **Class** | **Subclass** | **Redshift Type** | **Morphology & Type Flags** |
+|-----------|--------------|-------------------|-----------------------------|
+| A         | +            | Spectroscopic     | Both                        |
+| A         |              | Spectroscopic     | One                         |
+| A         | -            | Spectroscopic     | Neither                     |
+| B         | +            | Photometric       | Both                        |
+| B         |              | Photometric       | One                         |
+| B         | -            | Photometric       | Neither                     |
+| C         | +            | None              | Both                        |
+| C         |              | None              | One                         |
+| C         | -            | None              | Neither                     |
+
 ## Other useful links
 
 More information on Sherlock can be found in [documentation](https://lasair.readthedocs.io/en/develop/core_functions/sherlock.html) for the Lasair Transient Science Platform. 
