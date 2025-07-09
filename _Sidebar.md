@@ -1,5 +1,3 @@
-### [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki)
-
 ### Help
 
 ### Catalogues:
