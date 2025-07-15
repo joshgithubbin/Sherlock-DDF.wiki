@@ -2,9 +2,11 @@
 
 ### Help
 
-Catalogue Ranking System
-Cross-matching Methodology
-Lestrade User Guide
+- Catalogue Ranking System
+
+- Cross-matching Methodology
+
+- Lestrade User Guide
 
 ### Catalogues:
 
