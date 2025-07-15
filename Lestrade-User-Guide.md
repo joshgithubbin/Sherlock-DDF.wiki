@@ -15,6 +15,8 @@
 
 ### Cross-Matching
 
+### Understanding The Visual Aide
+
 ### Annotating Matches
 
 ### Testing Matches
