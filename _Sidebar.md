@@ -2,6 +2,10 @@
 
 ### Help
 
+Catalogue Ranking System
+Cross-matching Methodology
+Lestrade User Guide
+
 ### Catalogues:
 
 <details><summary>A+</summary>
