@@ -2,11 +2,11 @@
 
 ### Help
 
-- Catalogue Ranking System
+- [Catalogue Ranking System](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogue-Ranking-System)
 
-- Cross-matching Methodology
+- [Cross-Matching Methodology](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cross%E2%80%90Matching-Methodology)
 
-- Lestrade User Guide
+- [Lestrade User Guide](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Lestrade-User-Guide)
 
 ### Catalogues:
 
