@@ -8,3 +8,17 @@
 ### Creating a Wiki Page
 
 ## Cross-Matching User Guide
+
+### Selecting a Transient Sample
+
+### Selecting a Master Catalogue
+
+### Cross-Matching
+
+### Annotating Matches
+
+### Testing Matches
+
+### Cross-Matching Confidence Scores
+
+### Identifying Diffraction Spikes
