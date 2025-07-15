@@ -1,1 +1,0 @@
-**Authors:** J. G. Weston (jweston04@QUB.ac.uk)(QUB), D. R. Young (QUB)
