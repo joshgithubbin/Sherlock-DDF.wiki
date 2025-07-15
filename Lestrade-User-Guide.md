@@ -1,10 +1,10 @@
 
-### Autowiki User Guide
+## Autowiki User Guide
 
-## Summarising a Catalogue
+### Summarising a Catalogue
 
-## Editing a Summary
+### Editing a Summary
 
-## Creating a Wiki Page
+### Creating a Wiki Page
 
-### Cross-Matching User Guide
+## Cross-Matching User Guide
