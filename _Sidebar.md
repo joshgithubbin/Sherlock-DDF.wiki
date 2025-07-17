@@ -1,3 +1,5 @@
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/Lestrade%20logo.png?raw=true)
+
 ### [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki)
 
 ### Help
