@@ -2,6 +2,6 @@
 
 Authors: 
 
-J. G. Weston (QUB)                         S. J. Smartt (QUB, UoX)
+J. G. Weston (QUB)
 
 D. R. Young (QUB)
