@@ -15,6 +15,7 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
   
   
 <br/>
+
 ### Transient-Host Matching
 
 - Match Deep Drilling Field transients to the likeliest host via a morphology-based approach.
@@ -24,6 +25,7 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 - Assess catalogue usefulness by testing against known transient/galaxy matches.  
 
 <br/>
+
 ## Other useful links
 
 More information on Sherlock can be found in [documentation](https://lasair.readthedocs.io/en/develop/core_functions/sherlock.html) for the Lasair Transient Science Platform. 
