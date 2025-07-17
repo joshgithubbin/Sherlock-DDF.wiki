@@ -49,7 +49,7 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 - Catch diffraction spikes and identify blended hosts via ML and human-rule techniques.
 
 - Use annotated matches to train error-spotting algorithms.
-
+<br/>
 ***
 
 ## Other useful links
