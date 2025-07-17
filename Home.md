@@ -11,7 +11,6 @@ Every night for a decade, Rubin Observatory will take images of the sky using a 
 In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of observing time will be dedicated to other programs, including mini-surveys and intensive observation of a set of Deep Drilling Fields. Deeper coverage and more frequent temporal sampling (in at least some of the ugrizy filters) will be obtained for the Deep Drilling Fields than for typical points on the sky. The full Deep Drilling Field program will address a broad range of science topics, including Solar System, Galactic, and extragalactic studies.
 
 <img align="left" width="270" src="https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/1246549.png?raw=true" />
-<br/>
 
 ### Transient-Host Matching
 
