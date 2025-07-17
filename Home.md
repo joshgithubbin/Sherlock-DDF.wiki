@@ -23,7 +23,7 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 - Construct automated summarisation and analysis of Vizier catalogues for your own wikis. 
 
 - Assess catalogue utility and prioritise data for your science needs.  
-
+***
 <br/>
 
 <img align="left" width="290" src="https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/1246549.png?raw=true" />
