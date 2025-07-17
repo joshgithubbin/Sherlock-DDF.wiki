@@ -10,15 +10,15 @@ Every night for a decade, Rubin Observatory will take images of the sky using a 
 
 In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of observing time will be dedicated to other programs, including mini-surveys and intensive observation of a set of Deep Drilling Fields. Deeper coverage and more frequent temporal sampling (in at least some of the ugrizy filters) will be obtained for the Deep Drilling Fields than for typical points on the sky. The full Deep Drilling Field program will address a broad range of science topics, including Solar System, Galactic, and extragalactic studies.
 
-<img align="left" width="200" src="https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/1246549.png?raw=true" />
+<img align="left" width="300" src="https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/1246549.png?raw=true" />
 
 ## Transient-Host Matching
 
-Match Deep Drilling Field transients to the likeliest host via a morphology-based approach.
+- Match Deep Drilling Field transients to the likeliest host via a morphology-based approach.
 
-Combine any number of catalogues for a given deep drilling field to carry out offline host matching.
+- Combine any number of catalogues for a given deep drilling field to carry out offline host matching.
 
-Assess catalogue usefulness by testing against known transient/galaxy matches.
+- Assess catalogue usefulness by testing against known transient/galaxy matches.
 
 ## Other useful links
 
