@@ -12,6 +12,20 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 
 
 ***
+
+<img align="right" width="290" src="https://cdn2.webdamdb.com/1280_IQfCSPniWv01.jpg" />
+<br/>
+
+### Automated Catalogue Summarisation
+
+- Use the wiki to identify relevant Deep Drilling Field catalogues.
+
+- Construct automated summarisation and analysis of Vizier catalogues for your own wikis. 
+
+- Assess catalogue utility and prioritise data for your science needs.  
+
+<br/>
+
 <img align="left" width="290" src="https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/1246549.png?raw=true" />
 <br/>
 
