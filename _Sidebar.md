@@ -10,6 +10,8 @@
 
 - [Lestrade User Guide](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Lestrade-User-Guide)
 
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/lestrade%20autowiki.png?raw=true)
+
 ### Catalogues:
 
 <details><summary>A+</summary>
