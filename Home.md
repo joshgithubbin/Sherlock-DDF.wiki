@@ -12,6 +12,7 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 
 <img align="left" width="300" src="https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/1246549.png?raw=true" />
 
+  
 
 ### Transient-Host Matching
 
@@ -20,11 +21,6 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 - Combine any number of catalogues for a given deep drilling field to carry out offline host matching.
 
 - Assess catalogue usefulness by testing against known transient/galaxy matches.
-
-
-
-
-
 
 ## Other useful links
 
