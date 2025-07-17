@@ -1,1 +1,1 @@
-Authors: J. G. Weston (QUB), D. R. Young (QUB)
+Authors: J. G. Weston (QUB), D. R. Young (QUB) ![](https://blogs.qub.ac.uk/dipsa/wp-content/uploads/sites/14/2022/07/QUB-logo.png)
