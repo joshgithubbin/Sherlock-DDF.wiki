@@ -21,7 +21,8 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 
 - Combine any number of catalogues for a given deep drilling field to carry out offline host matching.
 
-- Assess catalogue usefulness by testing against known transient/galaxy matches.
+- Assess catalogue usefulness by testing against known transient/galaxy matches.  
+
 
 ## Other useful links
 
