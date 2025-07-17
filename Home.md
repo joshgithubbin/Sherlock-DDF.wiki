@@ -39,6 +39,16 @@ In addition to the main wide-fast-deep survey (roughly 18,000 deg2), 10-20% of o
 
 <br/>
 
+<img align="right" width="290" src="https://rubinobservatory.org/_next/image?url=https%3A%2F%2FRubin.canto.com%2Fdirect%2Fimage%2F3a4p6ip07138j1p7jt27e4es4t%2F5rWJEW6LnUsKPyEKMsTd080XNGs%2Fm3000%2F800&w=1920&q=75" />
+<br/>
+
+### Assess Transient Matches
+
+- Identify high and low-quality matches via a machine learning approach.
+
+- Catch diffraction spikes and identify blended hosts via ML and human-rule techniques.
+
+- Use annotated matches to train error-spotting algorithms.
 
 ***
 
