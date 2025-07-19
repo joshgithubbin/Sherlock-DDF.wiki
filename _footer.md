@@ -3,5 +3,6 @@
 **Authors:**
 
 J. G. Weston (QUB)
-
 D. R. Young (QUB)
+M. Nicholl (QUB)
+S. J. Smartt (Ox, QUB)
