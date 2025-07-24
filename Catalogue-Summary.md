@@ -1,5 +1,5 @@
 <details>
-<summary> **Catalogues in COSMOS** </summary>
+<summary>Catalogues in COSMOS</summary>
 
 | ID               | Catalogue                                          | No. Objects | zspec no. | zspec 90           | zspec 50 | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                           | Rank |
 | ---------------- | -------------------------------------------------- | ----------- | --------- | ------------------ | -------- | --------- | ------------------ | -------- | ---------- | ----------------------------------- | ---- |
@@ -59,7 +59,7 @@
 | VIII/95         | Herschel Multi-tiered Extragalactic Survey                    | 254266      |           |                    |                    |           |                    |          | FALSE      |                                        | C-   |
 </details>
 <details>
-<summary>**Catalogues in ELAIS-S1**</summary>
+<summary>Catalogues in ELAIS-S1</summary>
 
 | ID             | Catalogue                                             | No. Objects | zspec no. | zspec 90  | zspec 50 | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                   | Rank |
 | -------------- | ----------------------------------------------------- | ----------- | --------- | --------- | -------- | --------- | ------------------ | -------- | ---------- | --------------------------- | ---- |
@@ -70,7 +70,7 @@
 | VIII/95        | Herschel Multi-tiered Extragalactic Survey            | 86779       |           |           |          |           |                    |          | FALSE      |                             | C-   |
 </details>
 <details>
-<summary>**Catalogues in XMM-LSS**</summary>
+<summary>Catalogues in XMM-LSS</summary>
 
 | ID               | Catalogue                                        | No. Objects | zspec no. | zspec 90           | zspec 50           | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag      | Rank |
 | ---------------- | ------------------------------------------------ | ----------- | --------- | ------------------ | ------------------ | --------- | ------------------ | -------- | ---------- | -------------- | ---- |
