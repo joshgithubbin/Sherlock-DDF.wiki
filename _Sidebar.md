@@ -16,6 +16,8 @@
 
 ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/Catalogue%20Plotting/Code/wikipages/images/lestrade%20autowiki.png?raw=true)
 
+### [Catalogue Summary]
+
 ### Catalogues:
 
 <details><summary>A+</summary>
