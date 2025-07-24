@@ -1,4 +1,5 @@
-## Catalogues in COSMOS
+<details>
+<summary>## Catalogues in COSMOS</summary>
 
 | ID               | Catalogue                                          | No. Objects | zspec no. | zspec 90           | zspec 50 | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                           | Rank |
 | ---------------- | -------------------------------------------------- | ----------- | --------- | ------------------ | -------- | --------- | ------------------ | -------- | ---------- | ----------------------------------- | ---- |
@@ -28,7 +29,7 @@
 | J/A+A/602/A1     | VLA-COSMOS 3 GHz Large Project                     | 10830       |           |                    |          |           |                    |          | FALSE      |                                     | C-   |
 | J/AJ/138/1261    | SPITZER 70 \_m OBSERVATIONS OF THE COSMOS FIELD    | 2011        |           |                    |          |           |                    |          | FALSE      |                                     | C-   |
 | J/A+A/497/635    | XMM-Newton wide-field survey in COSMOS field       | 1887        |           |                    |          |           |                    |          | FALSE      |                                     | C-   |
-
+</details>
 ## Catalogues in ECDFS
 
 | ID              | Catalogue                                                     | No. Objects | zspec no. | zspec 90           | zspec 50           | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                              | Rank |
