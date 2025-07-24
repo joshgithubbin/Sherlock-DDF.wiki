@@ -22,8 +22,7 @@
 
 <details>
 <summary>A+</summary>
-- [MUSYC optical imaging in ECDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/MUSYC-optical-imaging-in-ECDF-S)
-- [The ACS-GC catalog] (https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-ACS-GC-catalog)
+* [MUSYC optical imaging in ECDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/MUSYC-optical-imaging-in-ECDF-S)
 </details>
 
 ### Acknowledgements
