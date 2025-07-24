@@ -22,7 +22,7 @@
 
 
 - [MUSYC optical imaging in ECDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/MUSYC-optical-imaging-in-ECDF-S)
-- [The ACS-GC catalog] (https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-ACS-GC-catalog)
+- [The ACS-GC catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-ACS-GC-catalog)
 
 </details>
 <details><summary>A</summary>
@@ -72,6 +72,61 @@
 - [Photometric redshifts of X-ray sources in CDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-redshifts-of-X-ray-sources-in-CDF-S)
 - [Cosmic web of galaxies in the COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cosmic-web-of-galaxies-in-the-COSMOS-field)
 - [ALHAMBRA Survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/ALHAMBRA-Survey)
+
+</details>
+
+
+<details><summary>B-</summary>
+
+
+- [Photometric Redshifts in COSMOS and XMM-LSS](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-Redshifts-in-COSMOS-and-XMM-LSS)
+- [Redshifts for galaxies in the HSC-SSP and unWISE](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshifts-for-galaxies-in-the-HSC-SSP-and-unWISE)
+- [XMM-SERVS survey X-ray sources for W-CDF-S & ELAIS-S1](https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM-SERVS-survey-X-ray-sources-for-W-CDF-S-&-ELAIS-S1)
+-  SMBH Growth in Starbust Galaxies with Chandra (page broken)
+- [CANDELS/GOOD-s and CDFS](https://github.com/joshgithubbin/Sherlock-DDF/wiki/GOODS-S-CANDELS-multiwavelength-catalog)
+- [ALMA Survey of Submillimeter Galaxies](https://github.com/joshgithubbin/Sherlock-DDF/wiki/An-ALMA-survey-of-ECDFS-submillimeter-galaxies)
+- [Redshifts from VIMOS VLT Deep Survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/VIMOS-Public-Extragalactic-Survey-(VIPERS)-DR1)
+- [Photometric redshifts of the 2Ms CDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Photometric-redshifts-of-the-2Ms-CDF-S)
+- [VLA survey of CDF-S. II.](https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA-survey-of-CDF-S.-II.)
+- [ALMA Redshift Survey of Submillimeter Galaxies](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshift-survey-of-ALMA-identified-SMGs-in-ECDFS)
+- [NuSTAR Extragalactic Surveys](https://github.com/joshgithubbin/Sherlock-DDF/wiki/NuSTAR-surveys-ECDF-S-catalog)
+- [COSMOS Multi-Wavelength Photometry Catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS-Multi-Wavelength-Photometry-Catalog)
+- [COSMOS2015 dataset machine learning photo-z](https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS2015-dataset-machine-learning-photo-z)
+- [2XMMi/SDSS Galaxy Cluster Survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/2XMMiSDSS-Galaxy-Cluster-Survey.-III.)
+
+</details>
+
+
+<details><summary>C+</summary>
+
+
+- VIRMOS deep imaging survey. VVDS-F02 catalog (page broken)
+- [CFHQSIR survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/CFHQSIR-survey)
+- [Chandra Deep Field South multi-colour data (page broken)](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Chandra-Deep-Field-South-multi-colour-data)
+
+</details>
+
+
+<details><summary>C</summary>
+
+
+- [MIGHTEE XMM-LSS Survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/MIGHTEE-catalogues-of-COSMOSXMM-LSS-fields)
+- [GOODS-S CANDELS multiwavelength catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/GOODS-S-CANDELS-multiwavelength-catalog)
+- [Multi-wavelength data in CANDELS COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Multi-wavelength-data-in-CANDELS-COSMOS-field)
+- [Star-galaxy multi narrow-band classification](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Star-galaxy-multi-narrow-band-classification)
+
+</details>
+
+
+<details><summary>C-</summary>
+
+
+- [Herschel Multi-tiered Extragalactic Survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Herschel-Multi-tiered-Extragalactic-Survey)
+- [The fourth UltraVISTA data release](https://github.com/joshgithubbin/Sherlock-DDF/wiki/The-fourth-UltraVISTA-data-release-(DR4))
+- [Machine learning predicted AGNs in HSC-Wide region](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Machine-learning-predicted-AGNs-in-HSC-Wide-region)
+- [VLA-COSMOS 3 GHz Large Project](https://github.com/joshgithubbin/Sherlock-DDF/wiki/VLA-COSMOS-3-GHz-Large-Project)
+- [SPITZER 70 _m OBSERVATIONS OF THE COSMOS FIELD](https://github.com/joshgithubbin/Sherlock-DDF/wiki/SpitzerMIPS-observations-of-the-COSMOS-field)
+- [XMM-Newton wide-field survey in COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/XMM-Newton-wide-field-survey-in-COSMOS-field)
 
 </details>
 
