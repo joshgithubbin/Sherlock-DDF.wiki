@@ -95,7 +95,6 @@
 - [COSMOS Multi-Wavelength Photometry Catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS-Multi-Wavelength-Photometry-Catalog)
 - [Redshifts for galaxies in the HSC-SSP and unWISE](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Redshifts-for-galaxies-in-the-HSC-SSP-and-unWISE)
 - [COSMOS2015 dataset machine learning photo-z](https://github.com/joshgithubbin/Sherlock-DDF/wiki/COSMOS2015-dataset-machine-learning-photo-z)
-- [Unknown Title](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Unknown-Title)
 
 </details>
 
