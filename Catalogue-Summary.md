@@ -1,5 +1,5 @@
 <details>
-<summary>## Catalogues in COSMOS</summary>
+<summary>**Catalogues in COSMOS**</summary>
 
 | ID               | Catalogue                                          | No. Objects | zspec no. | zspec 90           | zspec 50 | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                           | Rank |
 | ---------------- | -------------------------------------------------- | ----------- | --------- | ------------------ | -------- | --------- | ------------------ | -------- | ---------- | ----------------------------------- | ---- |
@@ -30,7 +30,8 @@
 | J/AJ/138/1261    | SPITZER 70 \_m OBSERVATIONS OF THE COSMOS FIELD    | 2011        |           |                    |          |           |                    |          | FALSE      |                                     | C-   |
 | J/A+A/497/635    | XMM-Newton wide-field survey in COSMOS field       | 1887        |           |                    |          |           |                    |          | FALSE      |                                     | C-   |
 </details>
-## Catalogues in ECDFS
+</details>
+<summary>Catalogues in ECDFS</summary>
 
 | ID              | Catalogue                                                     | No. Objects | zspec no. | zspec 90           | zspec 50           | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                              | Rank |
 | --------------- | ------------------------------------------------------------- | ----------- | --------- | ------------------ | ------------------ | --------- | ------------------ | -------- | ---------- | -------------------------------------- | ---- |
@@ -56,8 +57,9 @@
 | II/253A         | Chandra Deep Field South multi-colour data                    | 63501       |           |                    |                    |           |                    |          | TRUE       | ['MCclass']                            | C+   |
 | J/ApJS/207/24   | GOODS-S CANDELS multiwavelength catalog                       | 34930       |           |                    |                    |           |                    |          | FALSE      | ['S/G']                                | C    |
 | VIII/95         | Herschel Multi-tiered Extragalactic Survey                    | 254266      |           |                    |                    |           |                    |          | FALSE      |                                        | C-   |
-
-## Catalogues in ELAIS-S1
+</details>
+<details>
+<summary>**Catalogues in ELAIS-S1**</summary>
 
 | ID             | Catalogue                                             | No. Objects | zspec no. | zspec 90  | zspec 50 | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag                   | Rank |
 | -------------- | ----------------------------------------------------- | ----------- | --------- | --------- | -------- | --------- | ------------------ | -------- | ---------- | --------------------------- | ---- |
@@ -66,8 +68,9 @@
 | J/A+A/488/417  | XMM-Newton ELAIS-S1                                   | 478         | 285       | 2.20628   | 0.9928   | 467       | 3.8420000000000023 | 1.04     | FALSE      | ['Class', 'classification'] | B    |
 | J/ApJS/256/21  | XMM-SERVS survey X-ray sources for W-CDF-S & ELAIS-S1 | 2661        | 585       | 2.2236278 | 0.922    | 1480      | 2.1401000000000003 | 1.027    | FALSE      |                             | B-   |
 | VIII/95        | Herschel Multi-tiered Extragalactic Survey            | 86779       |           |           |          |           |                    |          | FALSE      |                             | C-   |
-
-## Catalogues in XMM-LSS
+</details>
+<details>
+<summary>**Catalogues in XMM-LSS**</summary>
 
 | ID               | Catalogue                                        | No. Objects | zspec no. | zspec 90           | zspec 50           | zphot no. | zphot 90           | zphot 50 | Morphology | Type_Flag      | Rank |
 | ---------------- | ------------------------------------------------ | ----------- | --------- | ------------------ | ------------------ | --------- | ------------------ | -------- | ---------- | -------------- | ---- |
@@ -84,3 +87,4 @@
 | J/A+A/616/A55    | CFHQSIR survey                                   | 691419      |           |                    |                    |           |                    |          | TRUE       | ['ClassStarY'] | C+   |
 | J/MNRAS/509/2150 | MIGHTEE XMM-LSS Survey                           | 20274       |           |                    |                    |           |                    |          | TRUE       |                | C    |
 | VIII/95          | Herschel Multi-tiered Extragalactic Survey       | 258612      |           |                    |                    |           |                    |          | FALSE      |                | C-   |
+</details>
