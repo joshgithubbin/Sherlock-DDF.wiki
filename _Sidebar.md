@@ -1,38 +1,38 @@
 
         
-        ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/pages/base/im/lestrade.png?raw=true)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/pages/base/im/lestrade.png?raw=true)
 
-        ### [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki)
+### [Home](https://github.com/joshgithubbin/Sherlock-DDF/wiki)
 
-        ### Help
+### Help
 
-        - [Catalogue Ranking System](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogue-Ranking-System)
+- [Catalogue Ranking System](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Catalogue-Ranking-System)
 
-        - [Cross-Matching Methodology](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cross-Matching-Methodology)
+- [Cross-Matching Methodology](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Cross-Matching-Methodology)
 
-        - [Lestrade User Guide](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Lestrade-User-Guide)
-
-
-        ***
+- [Lestrade User Guide](https://github.com/joshgithubbin/Sherlock-DDF/wiki/Lestrade-User-Guide)
 
 
-        ![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/pages/base/im//autowiki.png?raw=true)
+***
 
-        ### Catalogues:
 
-        <details><summary>A+</summary>
-        
-        -[The ACS-GC catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_200_9)
+![](https://github.com/joshgithubbin/Sherlock-DDF/blob/main/pages/base/im//autowiki.png?raw=true)
+
+### Catalogues:
+
+<details><summary>A+</summary>
+
+-[The ACS-GC catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_200_9)
 
 -[MUSYC optical imaging in ECDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_189_270)
 
 
 
-        </details>
-        
-        <details><summary>A</summary>
-        
-        -[XMM-LSS field. New XMM-Newton point-source cat.](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_478_2132)
+</details>
+
+<details><summary>A</summary>
+
+-[XMM-LSS field. New XMM-Newton point-source cat.](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_478_2132)
 
 -[ZFIRE v1.0 data release](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJ_828_21)
 
@@ -80,11 +80,11 @@
 
 
 
-        </details>
-        
-        <details><summary>A-</summary>
-        
-        -[zCOSMOS-bright catalog, DR3](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_172_70)
+</details>
+
+<details><summary>A-</summary>
+
+-[zCOSMOS-bright catalog, DR3](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_172_70)
 
 -[FMOS-COSMOS survey III. 0.7<z<2.5 galaxies](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_220_12)
 
@@ -102,21 +102,21 @@
 
 
 
-        </details>
-        
-        <details><summary>B+</summary>
-        
-        -[The COSMOS2020 catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_258_11)
+</details>
+
+<details><summary>B+</summary>
+
+-[The COSMOS2020 catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_258_11)
 
 -[SPLASH-SXDF multi-wavelength photometric catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_235_36)
 
 
 
-        </details>
-        
-        <details><summary>B</summary>
-        
-        -[Cosmic web of galaxies in the COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJ_837_16)
+</details>
+
+<details><summary>B</summary>
+
+-[Cosmic web of galaxies in the COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJ_837_16)
 
 -[ALHAMBRA Survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_441_2891)
 
@@ -126,11 +126,11 @@
 
 
 
-        </details>
-        
-        <details><summary>B-</summary>
-        
-        -[Photometric Redshifts in COSMOS and XMM-LSS](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_513_3719)
+</details>
+
+<details><summary>B-</summary>
+
+-[Photometric Redshifts in COSMOS and XMM-LSS](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_513_3719)
 
 -[COSMOS Multi-Wavelength Photometry Catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/II_284)
 
@@ -142,11 +142,11 @@
 
 
 
-        </details>
-        
-        <details><summary>C+</summary>
-        
-        -[II/286](https://github.com/joshgithubbin/Sherlock-DDF/wiki/II_286)
+</details>
+
+<details><summary>C+</summary>
+
+-[II/286](https://github.com/joshgithubbin/Sherlock-DDF/wiki/II_286)
 
 -[CFHQSIR survey](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_A+A_616_A55)
 
@@ -156,19 +156,19 @@
 
 
 
-        </details>
-        
-        <details><summary>C</summary>
-        
-        -[MIGHTEE catalogues of COSMOS/XMM-LSS fields](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_509_2150)
+</details>
+
+<details><summary>C</summary>
+
+-[MIGHTEE catalogues of COSMOS/XMM-LSS fields](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_MNRAS_509_2150)
 
 
 
-        </details>
-        
-        <details><summary>C-</summary>
+</details>
 
-        -[Spitzer/MIPS observations of the COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_AJ_138_1261)
+<details><summary>C-</summary>
+
+-[Spitzer/MIPS observations of the COSMOS field](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_AJ_138_1261)
 
 -[VLA-COSMOS 3 GHz Large Project](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_A+A_602_A1)
 
@@ -192,5 +192,4 @@
 
 
 
-        </details>
-        
+</details>
