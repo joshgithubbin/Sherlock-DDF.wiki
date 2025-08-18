@@ -22,9 +22,9 @@
 
 <details><summary>A+</summary>
 
--[The ACS-GC catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_200_9)
+- [The ACS-GC catalog](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_200_9)
 
--[MUSYC optical imaging in ECDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_189_270)
+- [MUSYC optical imaging in ECDF-S](https://github.com/joshgithubbin/Sherlock-DDF/wiki/J_ApJS_189_270)
 
 
 
